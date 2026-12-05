@@ -1,0 +1,1752 @@
+{
+  "issue": 1,
+  "historyThrough": 228,
+  "ignored": {},
+  "stories": [
+    {
+      "id": "main:ln",
+      "group": "ln",
+      "kind": "main",
+      "title": "Leo/need",
+      "url": "https://projectsekai.fandom.com/wiki/Leo/need/Story"
+    },
+    {
+      "id": "main:mmj",
+      "group": "mmj",
+      "kind": "main",
+      "title": "MORE MORE JUMP!",
+      "url": "https://projectsekai.fandom.com/wiki/MORE_MORE_JUMP!/Story"
+    },
+    {
+      "id": "main:vbs",
+      "group": "vbs",
+      "kind": "main",
+      "title": "Vivid BAD SQUAD",
+      "url": "https://projectsekai.fandom.com/wiki/Vivid_BAD_SQUAD/Story"
+    },
+    {
+      "id": "main:wxs",
+      "group": "wxs",
+      "kind": "main",
+      "title": "Wonderlands×Showtime",
+      "url": "https://projectsekai.fandom.com/wiki/Wonderlands_x_Showtime/Story"
+    },
+    {
+      "id": "main:n25",
+      "group": "n25",
+      "kind": "main",
+      "title": "Nightcord at 25:00",
+      "url": "https://projectsekai.fandom.com/wiki/25-ji,_Nightcord_de./Story"
+    },
+    {
+      "id": "jp:1",
+      "group": "ln",
+      "kind": "focus",
+      "title": "Stella After the Rain",
+      "url": "https://projectsekai.fandom.com/wiki/Stella_After_the_Rain/Story",
+      "date": "2020-10-09",
+      "round": 1,
+      "focus": "Saki"
+    },
+    {
+      "id": "jp:2",
+      "group": "n25",
+      "kind": "focus",
+      "title": "Imprisoned Marionette",
+      "url": "https://projectsekai.fandom.com/wiki/Imprisoned_Marionette/Story",
+      "date": "2020-10-20",
+      "round": 1,
+      "focus": "Mafuyu"
+    },
+    {
+      "id": "jp:3",
+      "group": "wxs",
+      "kind": "focus",
+      "title": "It's On! Wonder Halloween!",
+      "url": "https://projectsekai.fandom.com/wiki/It%27s_On!_Wonder_Halloween!/Story",
+      "date": "2020-10-31",
+      "round": 1,
+      "focus": "Rui"
+    },
+    {
+      "id": "jp:5",
+      "group": "mmj",
+      "kind": "focus",
+      "title": "Time to RE-START!",
+      "url": "https://projectsekai.fandom.com/wiki/Time_to_RE-START!/Story",
+      "date": "2020-11-19",
+      "round": 1,
+      "focus": "Airi"
+    },
+    {
+      "id": "jp:6",
+      "group": "vbs",
+      "kind": "focus",
+      "title": "Singing in Sync",
+      "url": "https://projectsekai.fandom.com/wiki/Singing_in_Sync/Story",
+      "date": "2020-11-30",
+      "round": 1,
+      "focus": "An"
+    },
+    {
+      "id": "jp:7",
+      "group": "mixed",
+      "kind": "extra",
+      "title": "KAMIYAMA HIGH FESTIVAL!",
+      "url": "https://projectsekai.fandom.com/wiki/KAMIYAMA_HIGH_FESTIVAL!/Story",
+      "date": "2020-12-10",
+      "round": 1
+    },
+    {
+      "id": "jp:8",
+      "group": "wxs",
+      "kind": "focus",
+      "title": "On This Holy Night, I Sing",
+      "url": "https://projectsekai.fandom.com/wiki/On_This_Holy_Night,_I_Sing/Story",
+      "date": "2020-12-20",
+      "round": 1,
+      "focus": "Nene"
+    },
+    {
+      "id": "jp:10",
+      "group": "ln",
+      "kind": "focus",
+      "title": "Don't Let Doubts Hold You Back",
+      "url": "https://projectsekai.fandom.com/wiki/Don%27t_Let_Doubts_Hold_You_Back/Story",
+      "date": "2021-01-10",
+      "round": 1,
+      "focus": "Honami"
+    },
+    {
+      "id": "jp:11",
+      "group": "mmj",
+      "kind": "focus",
+      "title": "My Color!",
+      "url": "https://projectsekai.fandom.com/wiki/My_Color!/Story",
+      "date": "2021-01-21",
+      "round": 1,
+      "focus": "Shizuku"
+    },
+    {
+      "id": "jp:12",
+      "group": "vbs",
+      "kind": "focus",
+      "title": "Nocturne Interlude",
+      "url": "https://projectsekai.fandom.com/wiki/Nocturne_Interlude/Story",
+      "date": "2021-01-31",
+      "round": 1,
+      "focus": "Toya"
+    },
+    {
+      "id": "jp:13",
+      "group": "ln",
+      "kind": "key-mixed",
+      "title": "Musical Twilight Parade",
+      "url": "https://projectsekai.fandom.com/wiki/Musical_Twilight_Parade/Story",
+      "date": "2021-02-09",
+      "round": 1
+    },
+    {
+      "id": "jp:14",
+      "group": "n25",
+      "kind": "focus",
+      "title": "Insatiable Pale Color",
+      "url": "https://projectsekai.fandom.com/wiki/Insatiable_Pale_Color/Story",
+      "date": "2021-02-18",
+      "round": 1,
+      "focus": "Ena"
+    },
+    {
+      "id": "jp:15",
+      "group": "wxs",
+      "kind": "focus",
+      "title": "Smile of a Dreamer",
+      "url": "https://projectsekai.fandom.com/wiki/Smile_of_a_Dreamer/Story",
+      "date": "2021-02-28",
+      "round": 1,
+      "focus": "Emu"
+    },
+    {
+      "id": "jp:16",
+      "group": "mixed",
+      "kind": "extra",
+      "title": "Doll Festival at the Tenma's",
+      "url": "https://projectsekai.fandom.com/wiki/Doll_Festival_at_the_Tenma%27s/Story",
+      "date": "2021-03-10",
+      "round": 1
+    },
+    {
+      "id": "jp:17",
+      "group": "mmj",
+      "kind": "focus",
+      "title": "Hear Me! Hopeful Show♪",
+      "url": "https://projectsekai.fandom.com/wiki/Hear_Me!_Hopeful_Show%E2%99%AA/Story",
+      "date": "2021-03-22",
+      "round": 1,
+      "focus": "Minori"
+    },
+    {
+      "id": "jp:18",
+      "group": "ln",
+      "kind": "key-mixed",
+      "title": "Singing Among the Cherry Blossoms",
+      "url": "https://projectsekai.fandom.com/wiki/Singing_Among_the_Cherry_Blossoms/Story",
+      "date": "2021-04-01",
+      "round": 1
+    },
+    {
+      "id": "jp:19",
+      "group": "n25",
+      "kind": "focus",
+      "title": "Secret Distance",
+      "url": "https://projectsekai.fandom.com/wiki/Secret_Distance/Story",
+      "date": "2021-04-11",
+      "round": 1,
+      "focus": "Mizuki"
+    },
+    {
+      "id": "jp:20",
+      "group": "ln",
+      "kind": "focus",
+      "title": "Resonating with you",
+      "url": "https://projectsekai.fandom.com/wiki/Resonating_with_you/Story",
+      "date": "2021-04-21",
+      "round": 1,
+      "focus": "Shiho"
+    },
+    {
+      "id": "jp:21",
+      "group": "vbs",
+      "kind": "focus",
+      "title": "STRAY BAD DOG",
+      "url": "https://projectsekai.fandom.com/wiki/STRAY_BAD_DOG/Story",
+      "date": "2021-04-30",
+      "round": 1,
+      "focus": "Akito"
+    },
+    {
+      "id": "jp:22",
+      "group": "n25",
+      "kind": "key-mixed",
+      "title": "What's On Your Mind? Exciting Picnic!",
+      "url": "https://projectsekai.fandom.com/wiki/What%27s_On_Your_Mind%3F_Exciting_Picnic!/Story",
+      "date": "2021-05-10",
+      "round": 1
+    },
+    {
+      "id": "jp:23",
+      "group": "mmj",
+      "kind": "focus",
+      "title": "You Deserve It! Break Time!",
+      "url": "https://projectsekai.fandom.com/wiki/You_Deserve_It!_Break_Time!/Story",
+      "date": "2021-05-21",
+      "round": 1,
+      "focus": "Haruka"
+    },
+    {
+      "id": "jp:25",
+      "group": "wxs",
+      "kind": "focus",
+      "title": "Wonder Magical Showtime!",
+      "url": "https://projectsekai.fandom.com/wiki/Wonder_Magical_Showtime!/Story",
+      "date": "2021-06-11",
+      "round": 1,
+      "focus": "Tsukasa"
+    },
+    {
+      "id": "jp:26",
+      "group": "n25",
+      "kind": "focus",
+      "title": "Carnation Recollection",
+      "url": "https://projectsekai.fandom.com/wiki/Carnation_Recollection/Story",
+      "date": "2021-06-21",
+      "round": 1,
+      "focus": "Kanade"
+    },
+    {
+      "id": "jp:28",
+      "group": "vbs",
+      "kind": "focus",
+      "title": "Awakening Beat",
+      "url": "https://projectsekai.fandom.com/wiki/Awakening_Beat/Story",
+      "date": "2021-07-09",
+      "round": 1,
+      "focus": "Kohane"
+    },
+    {
+      "id": "jp:34",
+      "group": "ln",
+      "kind": "focus",
+      "title": "A Bright Future!!",
+      "url": "https://projectsekai.fandom.com/wiki/A_Bright_Future!!/Story",
+      "date": "2021-09-10",
+      "round": 1,
+      "focus": "Ichika"
+    },
+    {
+      "id": "jp:27",
+      "group": "ln",
+      "kind": "focus",
+      "title": "Unnamed Harmony",
+      "url": "https://projectsekai.fandom.com/wiki/Unnamed_Harmony/Story",
+      "date": "2021-06-30",
+      "round": 2,
+      "focus": "Saki"
+    },
+    {
+      "id": "jp:29",
+      "group": "mixed",
+      "kind": "extra",
+      "title": "The Sounds of a Summer Festival!",
+      "url": "https://projectsekai.fandom.com/wiki/The_Sounds_of_a_Summer_Festival!/Story",
+      "date": "2021-07-20",
+      "round": 2
+    },
+    {
+      "id": "jp:31",
+      "group": "mmj",
+      "kind": "focus",
+      "title": "Happy Lovely Everyday!",
+      "url": "https://projectsekai.fandom.com/wiki/Happy_Lovely_Everyday!/Story",
+      "date": "2021-08-10",
+      "round": 2,
+      "focus": "Airi"
+    },
+    {
+      "id": "jp:32",
+      "group": "wxs",
+      "kind": "focus",
+      "title": "Mermaid Admiration",
+      "url": "https://projectsekai.fandom.com/wiki/Mermaid_Admiration/Story",
+      "date": "2021-08-20",
+      "round": 2,
+      "focus": "Nene"
+    },
+    {
+      "id": "jp:35",
+      "group": "n25",
+      "kind": "focus",
+      "title": "Mirage of Light",
+      "url": "https://projectsekai.fandom.com/wiki/Mirage_of_Light/Story",
+      "date": "2021-09-21",
+      "round": 2,
+      "focus": "Mafuyu"
+    },
+    {
+      "id": "jp:36",
+      "group": "mixed",
+      "kind": "extra",
+      "title": "Scramble Fan Festival!",
+      "url": "https://projectsekai.fandom.com/wiki/Scramble_Fan_Festival!/Story",
+      "date": "2021-10-01",
+      "round": 2
+    },
+    {
+      "id": "jp:37",
+      "group": "vbs",
+      "kind": "focus",
+      "title": "Bout for Beside You",
+      "url": "https://projectsekai.fandom.com/wiki/Bout_for_Beside_You/Story",
+      "date": "2021-10-11",
+      "round": 2,
+      "focus": "An"
+    },
+    {
+      "id": "jp:38",
+      "group": "wxs",
+      "kind": "focus",
+      "title": "Revival my dream",
+      "url": "https://projectsekai.fandom.com/wiki/Revival_my_dream/Story",
+      "date": "2021-10-21",
+      "round": 2,
+      "focus": "Rui",
+      "note": "skipped on the global server"
+    },
+    {
+      "id": "jp:39",
+      "group": "n25",
+      "kind": "focus",
+      "title": "What lies behind. What lies ahead.",
+      "url": "https://projectsekai.fandom.com/wiki/What_lies_behind._What_lies_ahead./Story",
+      "date": "2021-10-31",
+      "round": 2,
+      "focus": "Mizuki"
+    },
+    {
+      "id": "jp:40",
+      "group": "ln",
+      "kind": "focus",
+      "title": "Putting Feelings Into Words",
+      "url": "https://projectsekai.fandom.com/wiki/Putting_Feelings_Into_Words/Story",
+      "date": "2021-11-11",
+      "round": 2,
+      "focus": "Honami"
+    },
+    {
+      "id": "jp:42",
+      "group": "mixed",
+      "kind": "extra",
+      "title": "The Warmth of Intersecting Melodies",
+      "url": "https://projectsekai.fandom.com/wiki/The_Warmth_of_Intersecting_Melodies/Story",
+      "date": "2021-11-30",
+      "round": 2
+    },
+    {
+      "id": "jp:43",
+      "group": "mmj",
+      "kind": "focus",
+      "title": "MORE MORE Making Christmas",
+      "url": "https://projectsekai.fandom.com/wiki/MORE_MORE_Making_Christmas/Story",
+      "date": "2021-12-10",
+      "round": 2,
+      "focus": "Minori"
+    },
+    {
+      "id": "jp:44",
+      "group": "vbs",
+      "kind": "focus",
+      "title": "Same Dreams, Same Colors",
+      "url": "https://projectsekai.fandom.com/wiki/Same_Dreams,_Same_Colors/Story",
+      "date": "2021-12-20",
+      "round": 2,
+      "focus": "Toya"
+    },
+    {
+      "id": "jp:46",
+      "group": "wxs",
+      "kind": "focus",
+      "title": "Popping in My Heart!",
+      "url": "https://projectsekai.fandom.com/wiki/Popping_in_My_Heart!/Story",
+      "date": "2022-01-12",
+      "round": 2,
+      "focus": "Emu"
+    },
+    {
+      "id": "jp:47",
+      "group": "n25",
+      "kind": "focus",
+      "title": "Someday, From the Depths of Despair",
+      "url": "https://projectsekai.fandom.com/wiki/Someday,_From_the_Depths_of_Despair/Story",
+      "date": "2022-01-21",
+      "round": 2,
+      "focus": "Kanade"
+    },
+    {
+      "id": "jp:49",
+      "group": "vbs",
+      "kind": "focus",
+      "title": "The Legend Still Vivid",
+      "url": "https://projectsekai.fandom.com/wiki/The_Legend_Still_Vivid/Story",
+      "date": "2022-02-09",
+      "round": 2,
+      "focus": "Kohane"
+    },
+    {
+      "id": "jp:50",
+      "group": "ln",
+      "kind": "focus",
+      "title": "That day, the Sky was Far Away",
+      "url": "https://projectsekai.fandom.com/wiki/That_day,_the_Sky_was_Far_Away/Story",
+      "date": "2022-02-18",
+      "round": 2,
+      "focus": "Shiho"
+    },
+    {
+      "id": "jp:52",
+      "group": "mmj",
+      "kind": "focus",
+      "title": "Cast a Spell on You",
+      "url": "https://projectsekai.fandom.com/wiki/Cast_a_Spell_on_You/Story",
+      "date": "2022-03-11",
+      "round": 2,
+      "focus": "Shizuku"
+    },
+    {
+      "id": "jp:53",
+      "group": "n25",
+      "kind": "focus",
+      "title": "On This Blank Canvas, I Paint",
+      "url": "https://projectsekai.fandom.com/wiki/On_This_Blank_Canvas,_I_Paint/Story",
+      "date": "2022-03-20",
+      "round": 2,
+      "focus": "Ena"
+    },
+    {
+      "id": "jp:55",
+      "group": "wxs",
+      "kind": "focus",
+      "title": "On the Stage of Dazzling Light",
+      "url": "https://projectsekai.fandom.com/wiki/On_the_Stage_of_Dazzling_Light/Story",
+      "date": "2022-04-11",
+      "round": 2,
+      "focus": "Tsukasa"
+    },
+    {
+      "id": "jp:56",
+      "group": "ln",
+      "kind": "focus",
+      "title": "Live with Memories",
+      "url": "https://projectsekai.fandom.com/wiki/Live_with_Memories/Story",
+      "date": "2022-04-21",
+      "round": 2,
+      "focus": "Ichika"
+    },
+    {
+      "id": "jp:57",
+      "group": "mmj",
+      "kind": "focus",
+      "title": "Tied By Painful Hope",
+      "url": "https://projectsekai.fandom.com/wiki/Tied_By_Painful_Hope/Story",
+      "date": "2022-04-30",
+      "round": 2,
+      "focus": "Haruka"
+    },
+    {
+      "id": "jp:59",
+      "group": "vbs",
+      "kind": "focus",
+      "title": "THE POWER OF UNITY",
+      "url": "https://projectsekai.fandom.com/wiki/THE_POWER_OF_UNITY/Story",
+      "date": "2022-05-20",
+      "round": 2,
+      "focus": "Akito"
+    },
+    {
+      "id": "jp:61",
+      "group": "n25",
+      "kind": "focus",
+      "title": "What Lies Beyond Guiding a Lost Child",
+      "url": "https://projectsekai.fandom.com/wiki/What_Lies_Beyond_Guiding_a_Lost_Child/Story",
+      "date": "2022-06-10",
+      "round": 3,
+      "focus": "Mafuyu"
+    },
+    {
+      "id": "jp:62",
+      "group": "wxs",
+      "kind": "focus",
+      "title": "Desperate Times?! Island Panic!",
+      "url": "https://projectsekai.fandom.com/wiki/Desperate_Times%3F!_Island_Panic!/Story",
+      "date": "2022-06-20",
+      "round": 3,
+      "focus": "Nene"
+    },
+    {
+      "id": "jp:64",
+      "group": "vbs",
+      "kind": "focus",
+      "title": "The Vivid Old Tale",
+      "url": "https://projectsekai.fandom.com/wiki/The_Vivid_Old_Tale/Story",
+      "date": "2022-07-11",
+      "round": 3,
+      "focus": "An"
+    },
+    {
+      "id": "jp:65",
+      "group": "ln",
+      "kind": "focus",
+      "title": "No seek No find",
+      "url": "https://projectsekai.fandom.com/wiki/No_seek_No_find/Story",
+      "date": "2022-07-21",
+      "round": 3,
+      "focus": "Saki"
+    },
+    {
+      "id": "jp:66",
+      "group": "mixed",
+      "kind": "extra",
+      "title": "Close game/OFFLINE",
+      "url": "https://projectsekai.fandom.com/wiki/Close_game/OFFLINE/Story",
+      "date": "2022-07-31",
+      "round": 3
+    },
+    {
+      "id": "jp:67",
+      "group": "mmj",
+      "kind": "focus",
+      "title": "Chasing The Sparkle Beyond the Blue Sky",
+      "url": "https://projectsekai.fandom.com/wiki/Chasing_The_Sparkle_Beyond_the_Blue_Sky/Story",
+      "date": "2022-08-10",
+      "round": 3,
+      "focus": "Airi"
+    },
+    {
+      "id": "jp:68",
+      "group": "n25",
+      "kind": "focus",
+      "title": "And Now, I Wear This Ribbon",
+      "url": "https://projectsekai.fandom.com/wiki/And_Now,_I_Wear_This_Ribbon/Story",
+      "date": "2022-08-20",
+      "round": 3,
+      "focus": "Mizuki"
+    },
+    {
+      "id": "jp:69",
+      "group": "ln",
+      "kind": "focus",
+      "title": "Don't lose faith!",
+      "url": "https://projectsekai.fandom.com/wiki/Don%27t_lose_faith!/Story",
+      "date": "2022-08-31",
+      "round": 3,
+      "focus": "Shiho"
+    },
+    {
+      "id": "jp:70",
+      "group": "mixed",
+      "kind": "extra",
+      "title": "Paint What I Love ♪ Rainbow Canvas",
+      "url": "https://projectsekai.fandom.com/wiki/Paint_What_I_Love_%E2%99%AA_Rainbow_Canvas/Story",
+      "date": "2022-09-09",
+      "round": 3
+    },
+    {
+      "id": "jp:71",
+      "group": "vbs",
+      "kind": "focus",
+      "title": "Walk on and on",
+      "url": "https://projectsekai.fandom.com/wiki/Walk_on_and_on/Story",
+      "date": "2022-09-20",
+      "round": 3,
+      "focus": "Toya"
+    },
+    {
+      "id": "jp:72",
+      "group": "n25",
+      "kind": "key-mixed",
+      "title": "At This Festival Bathed in Twilight",
+      "url": "https://projectsekai.fandom.com/wiki/At_This_Festival_Bathed_in_Twilight/Story",
+      "date": "2022-09-30",
+      "round": 3
+    },
+    {
+      "id": "jp:73",
+      "group": "mmj",
+      "kind": "focus",
+      "title": "Dear Me, From Back Then",
+      "url": "https://projectsekai.fandom.com/wiki/Dear_Me,_From_Back_Then/Story",
+      "date": "2022-10-12",
+      "round": 3,
+      "focus": "Minori"
+    },
+    {
+      "id": "jp:74",
+      "group": "wxs",
+      "kind": "focus",
+      "title": "A Sad Farewell at the Curtain Call",
+      "url": "https://projectsekai.fandom.com/wiki/A_Sad_Farewell_at_the_Curtain_Call/Story",
+      "date": "2022-10-21",
+      "round": 3,
+      "focus": "Rui"
+    },
+    {
+      "id": "jp:76",
+      "group": "ln",
+      "kind": "focus",
+      "title": "Echo My Melody",
+      "url": "https://projectsekai.fandom.com/wiki/Echo_My_Melody/Story",
+      "date": "2022-11-11",
+      "round": 3,
+      "focus": "Ichika"
+    },
+    {
+      "id": "jp:77",
+      "group": "n25",
+      "kind": "focus",
+      "title": "Hope Will Someday Go Beyond the Morning",
+      "url": "https://projectsekai.fandom.com/wiki/Hope_Will_Someday_Go_Beyond_the_Morning/Story",
+      "date": "2022-11-20",
+      "round": 3,
+      "focus": "Ena"
+    },
+    {
+      "id": "jp:78",
+      "group": "mmj",
+      "kind": "focus",
+      "title": "Beyond The Dream of That Day",
+      "url": "https://projectsekai.fandom.com/wiki/Beyond_The_Dream_of_That_Day/Story",
+      "date": "2022-11-30",
+      "round": 3,
+      "focus": "Haruka"
+    },
+    {
+      "id": "jp:79",
+      "group": "vbs",
+      "kind": "focus",
+      "title": "Find A Way Out",
+      "url": "https://projectsekai.fandom.com/wiki/Find_A_Way_Out/Story",
+      "date": "2022-12-11",
+      "round": 3,
+      "focus": "Akito"
+    },
+    {
+      "id": "jp:82",
+      "group": "wxs",
+      "kind": "focus",
+      "title": "To The Gleaming Stars Halfway Through a Dream",
+      "url": "https://projectsekai.fandom.com/wiki/To_The_Gleaming_Stars_Halfway_Through_a_Dream/Story",
+      "date": "2023-01-10",
+      "round": 3,
+      "focus": "Emu"
+    },
+    {
+      "id": "jp:83",
+      "group": "ln",
+      "kind": "focus",
+      "title": "Little Bravers!",
+      "url": "https://projectsekai.fandom.com/wiki/Little_Bravers!/Story",
+      "date": "2023-01-21",
+      "round": 3,
+      "focus": "Honami"
+    },
+    {
+      "id": "jp:85",
+      "group": "mmj",
+      "kind": "focus",
+      "title": "At The End of The Unraveled Thread",
+      "url": "https://projectsekai.fandom.com/wiki/At_The_End_of_The_Unraveled_Thread/Story",
+      "date": "2023-02-10",
+      "round": 3,
+      "focus": "Shizuku"
+    },
+    {
+      "id": "jp:86",
+      "group": "vbs",
+      "kind": "focus",
+      "title": "Kick It Up a Notch",
+      "url": "https://projectsekai.fandom.com/wiki/Kick_It_Up_a_Notch/Story",
+      "date": "2023-02-19",
+      "round": 3,
+      "focus": "Kohane"
+    },
+    {
+      "id": "jp:88",
+      "group": "wxs",
+      "kind": "focus",
+      "title": "The Phoenix in the Distant Sky",
+      "url": "https://projectsekai.fandom.com/wiki/The_Phoenix_in_the_Distant_Sky/Story",
+      "date": "2023-03-11",
+      "round": 3,
+      "focus": "Tsukasa"
+    },
+    {
+      "id": "jp:89",
+      "group": "n25",
+      "kind": "focus",
+      "title": "Immiscible discord",
+      "url": "https://projectsekai.fandom.com/wiki/Immiscible_discord/Story",
+      "date": "2023-03-21",
+      "round": 3,
+      "focus": "Kanade"
+    },
+    {
+      "id": "jp:90",
+      "group": "ln",
+      "kind": "key-mixed",
+      "title": "In This Singing City",
+      "url": "https://projectsekai.fandom.com/wiki/In_This_Singing_City/Story",
+      "date": "2023-03-30",
+      "round": 4
+    },
+    {
+      "id": "jp:91",
+      "group": "ln",
+      "kind": "focus",
+      "title": "Get over it.",
+      "url": "https://projectsekai.fandom.com/wiki/Get_over_it./Story",
+      "date": "2023-04-11",
+      "round": 4,
+      "focus": "Saki"
+    },
+    {
+      "id": "jp:92",
+      "group": "mmj",
+      "kind": "focus",
+      "title": "Friendship Rebuilt",
+      "url": "https://projectsekai.fandom.com/wiki/Friendship_Rebuilt/Story",
+      "date": "2023-04-21",
+      "round": 4,
+      "focus": "Airi"
+    },
+    {
+      "id": "jp:93",
+      "group": "n25",
+      "kind": "focus",
+      "title": "We Escape to Survive",
+      "url": "https://projectsekai.fandom.com/wiki/We_Escape_to_Survive/Story",
+      "date": "2023-04-30",
+      "round": 4,
+      "focus": "Mizuki"
+    },
+    {
+      "id": "jp:95",
+      "group": "wxs",
+      "kind": "focus",
+      "title": "The Song of a Canary in Crisis",
+      "url": "https://projectsekai.fandom.com/wiki/The_Song_of_a_Canary_in_Crisis/Story",
+      "date": "2023-05-20",
+      "round": 4,
+      "focus": "Nene"
+    },
+    {
+      "id": "jp:97",
+      "group": "vbs",
+      "kind": "focus",
+      "title": "Light Up the Fire",
+      "url": "https://projectsekai.fandom.com/wiki/Light_Up_the_Fire/Story",
+      "date": "2023-06-10",
+      "round": 4,
+      "focus": "An"
+    },
+    {
+      "id": "jp:98",
+      "group": "mmj",
+      "kind": "focus",
+      "title": "STEP by STEP!",
+      "url": "https://projectsekai.fandom.com/wiki/STEP_by_STEP!/Story",
+      "date": "2023-06-20",
+      "round": 4,
+      "focus": "Minori"
+    },
+    {
+      "id": "jp:100",
+      "group": "n25",
+      "kind": "focus",
+      "title": "Farewell, My Mask",
+      "url": "https://projectsekai.fandom.com/wiki/Farewell,_My_Mask/Story",
+      "date": "2023-07-11",
+      "round": 4,
+      "focus": "Mafuyu"
+    },
+    {
+      "id": "jp:101",
+      "group": "ln",
+      "kind": "focus",
+      "title": "Our Constellation of Song",
+      "url": "https://projectsekai.fandom.com/wiki/Our_Constellation_of_Song/Story",
+      "date": "2023-07-21",
+      "round": 4,
+      "focus": "Ichika"
+    },
+    {
+      "id": "jp:103",
+      "group": "vbs",
+      "kind": "focus",
+      "title": "On Your Feet",
+      "url": "https://projectsekai.fandom.com/wiki/On_Your_Feet/Story",
+      "date": "2023-08-10",
+      "round": 4,
+      "focus": "Kohane"
+    },
+    {
+      "id": "jp:104",
+      "group": "wxs",
+      "kind": "focus",
+      "title": "Our Happy Ending",
+      "url": "https://projectsekai.fandom.com/wiki/Our_Happy_Ending/Story",
+      "date": "2023-08-21",
+      "round": 4,
+      "focus": "Emu"
+    },
+    {
+      "id": "jp:108",
+      "group": "mixed",
+      "kind": "extra",
+      "title": "Hello to a New Day!",
+      "url": "https://projectsekai.fandom.com/wiki/Hello_to_a_New_Day!/Story",
+      "date": "2023-09-30",
+      "round": 4
+    },
+    {
+      "id": "jp:109",
+      "group": "vbs",
+      "kind": "focus",
+      "title": "BURN MY SOUL",
+      "url": "https://projectsekai.fandom.com/wiki/BURN_MY_SOUL/Story",
+      "date": "2023-10-12",
+      "round": 4,
+      "focus": "Akito"
+    },
+    {
+      "id": "jp:110",
+      "group": "ln",
+      "kind": "focus",
+      "title": "Stick to your faith",
+      "url": "https://projectsekai.fandom.com/wiki/Stick_to_your_faith/Story",
+      "date": "2023-10-22",
+      "round": 4,
+      "focus": "Shiho"
+    },
+    {
+      "id": "jp:111",
+      "group": "mmj",
+      "kind": "focus",
+      "title": "The Warmth of a Guiding Hand",
+      "url": "https://projectsekai.fandom.com/wiki/The_Warmth_of_a_Guiding_Hand/Story",
+      "date": "2023-10-31",
+      "round": 4,
+      "focus": "Shizuku"
+    },
+    {
+      "id": "jp:112",
+      "group": "n25",
+      "kind": "world-link",
+      "title": "Searching for Sunken Shadows",
+      "url": "https://projectsekai.fandom.com/wiki/Searching_for_Sunken_Shadows/Story",
+      "date": "2023-11-08",
+      "round": 4,
+      "series": 1
+    },
+    {
+      "id": "jp:113",
+      "group": "wxs",
+      "kind": "focus",
+      "title": "Star of Your Own Story",
+      "url": "https://projectsekai.fandom.com/wiki/Star_of_Your_Own_Story/Story",
+      "date": "2023-11-22",
+      "round": 4,
+      "focus": "Tsukasa"
+    },
+    {
+      "id": "jp:116",
+      "group": "n25",
+      "kind": "focus",
+      "title": "The Way I Played That Day",
+      "url": "https://projectsekai.fandom.com/wiki/The_Way_I_Played_That_Day/Story",
+      "date": "2023-12-20",
+      "round": 4,
+      "focus": "Kanade"
+    },
+    {
+      "id": "jp:118",
+      "group": "vbs",
+      "kind": "world-link",
+      "title": "BREAK DOWN THE WALL",
+      "url": "https://projectsekai.fandom.com/wiki/BREAK_DOWN_THE_WALL/Story",
+      "date": "2024-01-09",
+      "round": 4,
+      "series": 1
+    },
+    {
+      "id": "jp:119",
+      "group": "wxs",
+      "kind": "focus",
+      "title": "Backlight Lens Flare",
+      "url": "https://projectsekai.fandom.com/wiki/Backlight_Lens_Flare/Story",
+      "date": "2024-01-23",
+      "round": 4,
+      "focus": "Rui"
+    },
+    {
+      "id": "jp:121",
+      "group": "ln",
+      "kind": "focus",
+      "title": "Lead With Courage and Kindness",
+      "url": "https://projectsekai.fandom.com/wiki/Lead_With_Courage_and_Kindness/Story",
+      "date": "2024-02-10",
+      "round": 4,
+      "focus": "Honami"
+    },
+    {
+      "id": "jp:125",
+      "group": "vbs",
+      "kind": "focus",
+      "title": "The first concerto",
+      "url": "https://projectsekai.fandom.com/wiki/The_first_concerto/Story",
+      "date": "2024-03-22",
+      "round": 4,
+      "focus": "Toya"
+    },
+    {
+      "id": "jp:127",
+      "group": "n25",
+      "kind": "focus",
+      "title": "Knowing the Unseen",
+      "url": "https://projectsekai.fandom.com/wiki/Knowing_the_Unseen/Story",
+      "date": "2024-04-10",
+      "round": 4,
+      "focus": "Ena"
+    },
+    {
+      "id": "jp:130",
+      "group": "mmj",
+      "kind": "world-link",
+      "title": "To One Day Reach that Flowery Stage",
+      "url": "https://projectsekai.fandom.com/wiki/To_One_Day_Reach_that_Flowery_Stage/Story",
+      "date": "2024-05-09",
+      "round": 4,
+      "series": 1
+    },
+    {
+      "id": "jp:133",
+      "group": "mmj",
+      "kind": "focus",
+      "title": "Lead to shine more",
+      "url": "https://projectsekai.fandom.com/wiki/Lead_to_shine_more/Story",
+      "date": "2024-06-10",
+      "round": 4,
+      "focus": "Haruka"
+    },
+    {
+      "id": "jp:122",
+      "group": "mmj",
+      "kind": "focus",
+      "title": "From the Marks Left Behind",
+      "url": "https://projectsekai.fandom.com/wiki/From_the_Marks_Left_Behind/Story",
+      "date": "2024-02-20",
+      "round": 5,
+      "focus": "Minori"
+    },
+    {
+      "id": "jp:124",
+      "group": "wxs",
+      "kind": "world-link",
+      "title": "With Your Sights on Stardom, Set Sail!",
+      "url": "https://projectsekai.fandom.com/wiki/With_Your_Sights_on_Stardom,_Set_Sail!/Story",
+      "date": "2024-03-08",
+      "round": 5,
+      "series": 1
+    },
+    {
+      "id": "jp:128",
+      "group": "ln",
+      "kind": "focus",
+      "title": "Parallel Harmonies",
+      "url": "https://projectsekai.fandom.com/wiki/Parallel_Harmonies/Story",
+      "date": "2024-04-20",
+      "round": 5,
+      "focus": "Saki"
+    },
+    {
+      "id": "jp:129",
+      "group": "vbs",
+      "kind": "focus",
+      "title": "Whip Yourself into Shape!",
+      "url": "https://projectsekai.fandom.com/wiki/Whip_Yourself_into_Shape!/Story",
+      "date": "2024-04-30",
+      "round": 5,
+      "focus": "An"
+    },
+    {
+      "id": "jp:131",
+      "group": "wxs",
+      "kind": "focus",
+      "title": "Perspective for smile",
+      "url": "https://projectsekai.fandom.com/wiki/Perspective_for_smile/Story",
+      "date": "2024-05-23",
+      "round": 5,
+      "focus": "Emu"
+    },
+    {
+      "id": "jp:134",
+      "group": "n25",
+      "kind": "focus",
+      "title": "A Light Drawn Closer",
+      "url": "https://projectsekai.fandom.com/wiki/A_Light_Drawn_Closer/Story",
+      "date": "2024-06-20",
+      "round": 5,
+      "focus": "Mafuyu"
+    },
+    {
+      "id": "jp:135",
+      "group": "vbs",
+      "kind": "focus",
+      "title": "OVER RAD SQUAD!!",
+      "url": "https://projectsekai.fandom.com/wiki/OVER_RAD_SQUAD!!/Story",
+      "date": "2024-06-30",
+      "round": 5,
+      "focus": "Kohane"
+    },
+    {
+      "id": "jp:136",
+      "group": "wxs",
+      "kind": "focus",
+      "title": "HALT! Tenma's on the Case!",
+      "url": "https://projectsekai.fandom.com/wiki/HALT!_Tenma%27s_on_the_Case!/Story",
+      "date": "2024-07-09",
+      "round": 5,
+      "focus": "Tsukasa"
+    },
+    {
+      "id": "jp:137",
+      "group": "ln",
+      "kind": "world-link",
+      "title": "Our Starry Sky Leading to the Future",
+      "url": "https://projectsekai.fandom.com/wiki/Our_Starry_Sky_Leading_to_the_Future/Story",
+      "date": "2024-07-17",
+      "round": 5,
+      "series": 1
+    },
+    {
+      "id": "jp:138",
+      "group": "mmj",
+      "kind": "focus",
+      "title": "Chase my IDEAL IDOL!",
+      "url": "https://projectsekai.fandom.com/wiki/Chase_my_IDEAL_IDOL!/Story",
+      "date": "2024-07-31",
+      "round": 5,
+      "focus": "Airi"
+    },
+    {
+      "id": "jp:140",
+      "group": "mixed",
+      "kind": "world-link",
+      "title": "With You at SEKAI's Beginnings",
+      "url": "https://projectsekai.fandom.com/wiki/With_You_at_SEKAI%27s_Beginnings/Story",
+      "date": "2024-08-17",
+      "round": 5,
+      "series": 1,
+      "note": "Virtual Singer"
+    },
+    {
+      "id": "jp:143",
+      "group": "ln",
+      "kind": "focus",
+      "title": "This moment with you!",
+      "url": "https://projectsekai.fandom.com/wiki/This_moment_with_you!/Story",
+      "date": "2024-09-20",
+      "round": 5,
+      "focus": "Ichika"
+    },
+    {
+      "id": "jp:144",
+      "group": "mixed",
+      "kind": "extra",
+      "title": "Here on Our Dream Stage",
+      "url": "https://projectsekai.fandom.com/wiki/Here_on_Our_Dream_Stage/Story",
+      "date": "2024-09-30",
+      "round": 5
+    },
+    {
+      "id": "jp:145",
+      "group": "n25",
+      "kind": "focus",
+      "title": "Whither This Path of Thorns",
+      "url": "https://projectsekai.fandom.com/wiki/Whither_This_Path_of_Thorns/Story",
+      "date": "2024-10-12",
+      "round": 5,
+      "focus": "Mizuki"
+    },
+    {
+      "id": "jp:146",
+      "group": "vbs",
+      "kind": "focus",
+      "title": "Rekindle the flame",
+      "url": "https://projectsekai.fandom.com/wiki/Rekindle_the_flame/Story",
+      "date": "2024-10-21",
+      "round": 5,
+      "focus": "Akito"
+    },
+    {
+      "id": "jp:149",
+      "group": "wxs",
+      "kind": "focus",
+      "title": "The Power Of Regret",
+      "url": "https://projectsekai.fandom.com/wiki/The_Power_Of_Regret/Story",
+      "date": "2024-11-20",
+      "round": 5,
+      "focus": "Nene"
+    },
+    {
+      "id": "jp:150",
+      "group": "n25",
+      "kind": "focus",
+      "title": "With Our Wounded Hands",
+      "url": "https://projectsekai.fandom.com/wiki/With_Our_Wounded_Hands/Story",
+      "date": "2024-11-30",
+      "round": 5,
+      "focus": "Ena"
+    },
+    {
+      "id": "jp:151",
+      "group": "mmj",
+      "kind": "focus",
+      "title": "Grow glorious glow",
+      "url": "https://projectsekai.fandom.com/wiki/Grow_glorious_glow/Story",
+      "date": "2024-12-11",
+      "round": 5,
+      "focus": "Shizuku"
+    },
+    {
+      "id": "jp:154",
+      "group": "vbs",
+      "kind": "focus",
+      "title": "Time to take off!",
+      "url": "https://projectsekai.fandom.com/wiki/Time_to_take_off!/Story",
+      "date": "2025-01-11",
+      "round": 5,
+      "focus": "Toya"
+    },
+    {
+      "id": "jp:157",
+      "group": "mmj",
+      "kind": "focus",
+      "title": "Rise and Strive",
+      "url": "https://projectsekai.fandom.com/wiki/Rise_and_Strive/Story",
+      "date": "2025-02-10",
+      "round": 5,
+      "focus": "Haruka"
+    },
+    {
+      "id": "jp:161",
+      "group": "n25",
+      "kind": "focus",
+      "title": "Unreliable Notes",
+      "url": "https://projectsekai.fandom.com/wiki/Unreliable_Notes/Story",
+      "date": "2025-03-20",
+      "round": 5,
+      "focus": "Kanade"
+    },
+    {
+      "id": "jp:162",
+      "group": "ln",
+      "kind": "focus",
+      "title": "Find the dream view",
+      "url": "https://projectsekai.fandom.com/wiki/Find_the_dream_view/Story",
+      "date": "2025-03-30",
+      "round": 5,
+      "focus": "Shiho"
+    },
+    {
+      "id": "jp:167",
+      "group": "wxs",
+      "kind": "world-link",
+      "title": "Dear my fellows",
+      "url": "https://projectsekai.fandom.com/wiki/Dear_my_fellows/Story",
+      "date": "2025-05-09",
+      "round": 5,
+      "series": 2
+    },
+    {
+      "id": "jp:171",
+      "group": "ln",
+      "kind": "world-link",
+      "title": "Ordinary, yet special us",
+      "url": "https://projectsekai.fandom.com/wiki/Ordinary,_yet_special_us/Story",
+      "date": "2025-06-23",
+      "round": 5,
+      "series": 2
+    },
+    {
+      "id": "jp:172",
+      "group": "wxs",
+      "kind": "focus",
+      "title": "Deeper and deeper",
+      "url": "https://projectsekai.fandom.com/wiki/Deeper_and_deeper/Story",
+      "date": "2025-07-07",
+      "round": 5,
+      "focus": "Rui"
+    },
+    {
+      "id": "jp:173",
+      "group": "ln",
+      "kind": "focus",
+      "title": "Unsteady, still steady step",
+      "url": "https://projectsekai.fandom.com/wiki/Unsteady,_still_steady_step/Story",
+      "date": "2025-07-15",
+      "round": 5,
+      "focus": "Honami"
+    },
+    {
+      "id": "jp:147",
+      "group": "ln",
+      "kind": "focus",
+      "title": "Happy Enjoy Music!",
+      "url": "https://projectsekai.fandom.com/wiki/Happy_Enjoy_Music!/Story",
+      "date": "2024-10-31",
+      "round": 6,
+      "focus": "Saki"
+    },
+    {
+      "id": "jp:163",
+      "group": "vbs",
+      "kind": "world-link",
+      "title": "Turning Pain into Drive",
+      "url": "https://projectsekai.fandom.com/wiki/Turning_Pain_into_Drive/Story",
+      "date": "2025-04-08",
+      "round": 6,
+      "series": 2
+    },
+    {
+      "id": "jp:164",
+      "group": "wxs",
+      "kind": "focus",
+      "title": "Choices for the future",
+      "url": "https://projectsekai.fandom.com/wiki/Choices_for_the_future/Story",
+      "date": "2025-04-22",
+      "round": 6,
+      "focus": "Emu"
+    },
+    {
+      "id": "jp:165",
+      "group": "n25",
+      "kind": "focus",
+      "title": "The Stopped Hand Moves Once More",
+      "url": "https://projectsekai.fandom.com/wiki/The_Stopped_Hand_Moves_Once_More/Story",
+      "date": "2025-04-30",
+      "round": 6,
+      "focus": "Mafuyu"
+    },
+    {
+      "id": "jp:168",
+      "group": "mmj",
+      "kind": "focus",
+      "title": "Cheer with my Heart!",
+      "url": "https://projectsekai.fandom.com/wiki/Cheer_with_my_Heart!/Story",
+      "date": "2025-05-23",
+      "round": 6,
+      "focus": "Airi"
+    },
+    {
+      "id": "jp:169",
+      "group": "vbs",
+      "kind": "focus",
+      "title": "Aim higher and higher!",
+      "url": "https://projectsekai.fandom.com/wiki/Aim_higher_and_higher!/Story",
+      "date": "2025-05-31",
+      "round": 6,
+      "focus": "Kohane"
+    },
+    {
+      "id": "jp:170",
+      "group": "n25",
+      "kind": "world-link",
+      "title": "In an Ephemeral Embrace",
+      "url": "https://projectsekai.fandom.com/wiki/In_an_Ephemeral_Embrace/Story",
+      "date": "2025-06-09",
+      "round": 6,
+      "series": 2
+    },
+    {
+      "id": "jp:174",
+      "group": "mmj",
+      "kind": "focus",
+      "title": "Start rolling! stars' crossing",
+      "url": "https://projectsekai.fandom.com/wiki/Start_rolling!_stars%27_crossing/Story",
+      "date": "2025-07-23",
+      "round": 6,
+      "focus": "Minori"
+    },
+    {
+      "id": "jp:175",
+      "group": "vbs",
+      "kind": "focus",
+      "title": "Competitive fire!",
+      "url": "https://projectsekai.fandom.com/wiki/Competitive_fire!/Story",
+      "date": "2025-07-31",
+      "round": 6,
+      "focus": "An"
+    },
+    {
+      "id": "jp:176",
+      "group": "mmj",
+      "kind": "world-link",
+      "title": "All ways Jump! with you",
+      "url": "https://projectsekai.fandom.com/wiki/All_ways_Jump!_with_you/Story",
+      "date": "2025-08-08",
+      "round": 6,
+      "series": 2
+    },
+    {
+      "id": "jp:177",
+      "group": "n25",
+      "kind": "focus",
+      "title": "Tying Tomorrow's Ribbon",
+      "url": "https://projectsekai.fandom.com/wiki/Tying_Tomorrow%27s_Ribbon/Story",
+      "date": "2025-08-22",
+      "round": 6,
+      "focus": "Mizuki"
+    },
+    {
+      "id": "jp:178",
+      "group": "wxs",
+      "kind": "focus",
+      "title": "Deep Dark For Light",
+      "url": "https://projectsekai.fandom.com/wiki/Deep_Dark_For_Light/Story",
+      "date": "2025-08-30",
+      "round": 6,
+      "focus": "Tsukasa"
+    },
+    {
+      "id": "jp:179",
+      "group": "mixed",
+      "kind": "world-link",
+      "title": "Link the Beats!",
+      "url": "https://projectsekai.fandom.com/wiki/Link_the_Beats!/Story",
+      "date": "2025-09-06",
+      "round": 6,
+      "series": 2,
+      "note": "Virtual Singer"
+    },
+    {
+      "id": "jp:180",
+      "group": "mixed",
+      "kind": "world-link",
+      "title": "Wishes in Bloom!",
+      "url": "https://projectsekai.fandom.com/wiki/Wishes_in_Bloom!/Story",
+      "date": "2025-09-25",
+      "round": 6,
+      "series": 2,
+      "note": "finale"
+    },
+    {
+      "id": "jp:181",
+      "group": "mixed",
+      "kind": "extra",
+      "title": "Our Golden Days",
+      "url": "https://projectsekai.fandom.com/wiki/Our_Golden_Days/Story",
+      "date": "2025-09-30",
+      "round": 6
+    },
+    {
+      "id": "jp:182",
+      "group": "ln",
+      "kind": "focus",
+      "title": "Connected by a Heartbeat",
+      "url": "https://projectsekai.fandom.com/wiki/Connected_by_a_Heartbeat",
+      "date": "2025-10-11",
+      "round": 6,
+      "focus": "Ichika"
+    },
+    {
+      "id": "jp:183",
+      "group": "mmj",
+      "kind": "focus",
+      "title": "Blending Together, Just Like Before",
+      "url": "https://projectsekai.fandom.com/wiki/Blending_Together,_Just_Like_Before",
+      "date": "2025-10-21",
+      "round": 6,
+      "focus": "Shizuku"
+    },
+    {
+      "id": "jp:184",
+      "group": "n25",
+      "kind": "focus",
+      "title": "Colors of Pure Sense",
+      "url": "https://projectsekai.fandom.com/wiki/Colors_of_Pure_Sense",
+      "date": "2025-10-31",
+      "round": 6,
+      "focus": "Ena"
+    },
+    {
+      "id": "jp:185",
+      "group": "wxs",
+      "kind": "focus",
+      "title": "Triumphant Protagonista",
+      "url": "https://projectsekai.fandom.com/wiki/Triumphant_Protagonista",
+      "date": "2025-11-10",
+      "round": 6,
+      "focus": "Nene"
+    },
+    {
+      "id": "jp:187",
+      "group": "vbs",
+      "kind": "focus",
+      "title": "Overcome one's limits",
+      "url": "https://projectsekai.fandom.com/wiki/Overcome_one%27s_limits",
+      "date": "2025-11-20",
+      "round": 6,
+      "focus": "Akito"
+    },
+    {
+      "id": "jp:190",
+      "group": "mmj",
+      "kind": "focus",
+      "title": "This story continues with hope",
+      "url": "https://projectsekai.fandom.com/wiki/This_story_continues_with_hope",
+      "date": "2025-12-21",
+      "round": 6,
+      "focus": "Haruka"
+    },
+    {
+      "id": "jp:192",
+      "group": "n25",
+      "kind": "focus",
+      "title": "Knock on Unwaking Dreams",
+      "url": "https://projectsekai.fandom.com/wiki/Knock_on_Unwaking_Dreams",
+      "date": "2026-01-11",
+      "round": 6,
+      "focus": "Kanade"
+    },
+    {
+      "id": "jp:193",
+      "group": "vbs",
+      "kind": "focus",
+      "title": "GO ALL OUT",
+      "url": "https://projectsekai.fandom.com/wiki/GO_ALL_OUT",
+      "date": "2026-01-21",
+      "round": 6,
+      "focus": "Toya"
+    },
+    {
+      "id": "jp:195",
+      "group": "ln",
+      "kind": "focus",
+      "title": "Path made by faith",
+      "url": "https://projectsekai.fandom.com/wiki/Path_made_by_faith",
+      "date": "2026-02-10",
+      "round": 6,
+      "focus": "Shiho"
+    },
+    {
+      "id": "jp:200",
+      "group": "wxs",
+      "kind": "focus",
+      "title": "Afterglow's Inside Direction",
+      "url": "https://projectsekai.fandom.com/wiki/Afterglow%27s_Inside_Direction",
+      "date": "2026-03-30",
+      "round": 6,
+      "focus": "Rui"
+    },
+    {
+      "id": "jp:203",
+      "group": "ln",
+      "kind": "focus",
+      "title": "Tracing Warm Memories",
+      "url": "https://projectsekai.fandom.com/wiki/Tracing_Warm_Memories",
+      "date": "2026-04-30",
+      "round": 6,
+      "focus": "Honami"
+    },
+    {
+      "id": "jp:188",
+      "group": "ln",
+      "kind": "focus",
+      "title": "The Sky That Night Was Empty",
+      "url": "https://projectsekai.fandom.com/wiki/The_Sky_That_Night_Was_Empty",
+      "date": "2025-11-30",
+      "round": 7,
+      "focus": "Saki"
+    },
+    {
+      "id": "jp:196",
+      "group": "wxs",
+      "kind": "focus",
+      "title": "CHANGE! Emu is a Princess?!",
+      "url": "https://projectsekai.fandom.com/wiki/CHANGE!_Emu_is_a_Princess%3F!",
+      "date": "2026-02-19",
+      "round": 7,
+      "focus": "Emu"
+    },
+    {
+      "id": "jp:198",
+      "group": "mmj",
+      "kind": "focus",
+      "title": "Open up new horizons!",
+      "url": "https://projectsekai.fandom.com/wiki/Open_up_new_horizons!",
+      "date": "2026-03-10",
+      "round": 7,
+      "focus": "Airi"
+    },
+    {
+      "id": "jp:199",
+      "group": "n25",
+      "kind": "focus",
+      "title": "Amid the Wavering Light",
+      "url": "https://projectsekai.fandom.com/wiki/Amid_the_Wavering_Light",
+      "date": "2026-03-20",
+      "round": 7,
+      "focus": "Mizuki"
+    },
+    {
+      "id": "jp:201",
+      "group": "vbs",
+      "kind": "focus",
+      "title": "Show 'em what's up!",
+      "url": "https://projectsekai.fandom.com/wiki/Show_%27em_what%27s_up!",
+      "date": "2026-04-09",
+      "round": 7,
+      "focus": "An"
+    },
+    {
+      "id": "jp:202",
+      "group": "mixed",
+      "kind": "world-link",
+      "title": "Promised Passerelle",
+      "url": "https://projectsekai.fandom.com/wiki/Promised_Passerelle",
+      "date": "2026-04-18",
+      "round": 7,
+      "series": 3
+    },
+    {
+      "id": "jp:204",
+      "group": "vbs",
+      "kind": "focus",
+      "title": "Stay solid, No fold",
+      "url": "https://projectsekai.fandom.com/wiki/Stay_solid,_No_fold",
+      "date": "2026-05-08",
+      "round": 7,
+      "focus": "Kohane"
+    },
+    {
+      "id": "jp:205",
+      "group": "mixed",
+      "kind": "world-link",
+      "title": "Great Yell for Dreamers!",
+      "url": "https://projectsekai.fandom.com/wiki/Great_Yell_for_Dreamers!",
+      "date": "2026-05-17",
+      "round": 7,
+      "series": 3
+    },
+    {
+      "id": "jp:207",
+      "group": "mixed",
+      "kind": "world-link",
+      "title": "Into the New Light",
+      "url": "https://projectsekai.fandom.com/wiki/Into_the_New_Light",
+      "date": "2026-06-08",
+      "round": 7,
+      "series": 3
+    },
+    {
+      "id": "jp:208",
+      "group": "wxs",
+      "kind": "focus",
+      "title": "Phantom maze monster",
+      "url": "https://projectsekai.fandom.com/wiki/Phantom_maze_monster",
+      "date": "2026-06-20",
+      "round": 7,
+      "focus": "Tsukasa"
+    },
+    {
+      "id": "jp:209",
+      "group": "mmj",
+      "kind": "focus",
+      "title": "Idol Hanasato Minori ~the forefront of dreams~",
+      "url": "https://projectsekai.fandom.com/wiki/Idol_Hanasato_Minori_~the_forefront_of_dreams~",
+      "date": "2026-06-30",
+      "round": 7,
+      "focus": "Minori"
+    },
+    {
+      "id": "jp:210",
+      "group": "n25",
+      "kind": "focus",
+      "title": "Let Colors Bloom in the Unfading Present",
+      "url": "https://projectsekai.fandom.com/wiki/Let_Colors_Bloom_in_the_Unfading_Present",
+      "date": "2026-07-09",
+      "round": 7,
+      "focus": "Ena"
+    },
+    {
+      "id": "jp:211",
+      "group": "mixed",
+      "kind": "world-link",
+      "title": "By Your Side, Seeing Tomorrow Together",
+      "url": "https://projectsekai.fandom.com/wiki/By_Your_Side,_Seeing_Tomorrow_Together",
+      "date": "2026-07-19",
+      "round": 7,
+      "series": 3
+    },
+    {
+      "id": "jp:212",
+      "group": "ln",
+      "kind": "focus",
+      "title": "Echo of a Prayer",
+      "url": "https://projectsekai.fandom.com/wiki/Echo_of_a_Prayer",
+      "date": "2026-07-31",
+      "round": 7,
+      "focus": "Ichika"
+    },
+    {
+      "id": "jp:213",
+      "group": "mmj",
+      "kind": "focus",
+      "title": "Leap Beyond The Limits!",
+      "url": "https://projectsekai.fandom.com/wiki/Leap_Beyond_The_Limits!",
+      "date": "2026-08-09",
+      "round": 7,
+      "focus": "Haruka"
+    },
+    {
+      "id": "jp:214",
+      "group": "mixed",
+      "kind": "world-link",
+      "title": "Again And Again Ambition!",
+      "url": "https://projectsekai.fandom.com/wiki/Again_And_Again_Ambition!",
+      "date": "2026-08-17",
+      "round": 7,
+      "series": 3
+    },
+    {
+      "id": "jp:216",
+      "group": "vbs",
+      "kind": "focus",
+      "title": "After the Fire",
+      "url": "https://projectsekai.fandom.com/wiki/After_the_Fire",
+      "date": "2026-09-06",
+      "round": 7,
+      "focus": "Akito"
+    },
+    {
+      "id": "jp:217",
+      "group": "wxs",
+      "kind": "focus",
+      "title": "Drive to Dream!",
+      "url": "https://projectsekai.fandom.com/wiki/Drive_to_Dream!",
+      "date": "2026-09-14",
+      "round": 7,
+      "focus": "Nene"
+    },
+    {
+      "id": "jp:218",
+      "group": "mixed",
+      "kind": "world-link",
+      "title": "Connect to SEKAI!",
+      "url": "https://projectsekai.fandom.com/wiki/Connect_to_SEKAI!",
+      "date": "2026-09-25",
+      "round": 7,
+      "series": 3,
+      "note": "finale"
+    },
+    {
+      "id": "jp:219",
+      "group": "mixed",
+      "kind": "extra",
+      "title": "Side by Side, Our Ways!",
+      "url": "https://projectsekai.fandom.com/wiki/Side_by_Side,_Our_Ways!",
+      "date": "2026-09-30",
+      "round": 7
+    },
+    {
+      "id": "jp:220",
+      "group": "ln",
+      "kind": "focus",
+      "title": "Stars Off Orbit",
+      "url": "https://projectsekai.fandom.com/wiki/Stars_Off_Orbit",
+      "date": "2026-10-12",
+      "round": 7,
+      "focus": "Honami"
+    },
+    {
+      "id": "jp:223",
+      "group": "n25",
+      "kind": "focus",
+      "title": "A Melody For You Someday",
+      "url": "https://projectsekai.fandom.com/wiki/A_Melody_For_You_Someday",
+      "date": "2026-10-31",
+      "round": 7,
+      "focus": "Kanade"
+    },
+    {
+      "id": "jp:225",
+      "group": "mmj",
+      "kind": "focus",
+      "title": "My Searing Light",
+      "url": "https://projectsekai.fandom.com/wiki/My_Searing_Light",
+      "date": "2026-11-11",
+      "round": 7,
+      "focus": "Shizuku"
+    },
+    {
+      "id": "jp:228",
+      "group": "vbs",
+      "kind": "focus",
+      "title": "Spark the Pulse",
+      "url": "https://projectsekai.fandom.com/wiki/Spark_the_Pulse",
+      "date": "2026-11-30",
+      "round": 7,
+      "focus": "Toya"
+    }
+  ],
+  "review": []
+}
