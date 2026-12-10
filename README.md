@@ -9,25 +9,57 @@ numbered focuses, key mixed events, and unit World Links are part of the key rea
 [maintenance and audit guide](MAINTENANCE.md)
 
 <!-- youtube:start -->
-## watch on YouTube (English)
+## watch on YouTube — official English game
 
-Prefer the [official COLORFUL STAGE! English channel's playlists](https://www.youtube.com/@HATSUNEMIKUCOLORFULSTAGE/playlists) when available. The links below are community English-subtitled playlists, not official localizations. Japanese voice audio is expected; turn on English captions when needed. Use the reading order below rather than autoplaying into later events.
+Use recordings from the verified **HATSUNE MIKU: COLORFUL STAGE!** global channel, published by the game's rights holders. These use the official English localization in the game itself, not Japanese-game recordings with fan-translated captions. Voice acting is still Japanese.
 
-| Unit | Main story | Key event stories |
+**[Official YouTube playlists](https://www.youtube.com/@HATSUNEMIKUCOLORFULSTAGE/playlists)** · [Official channel videos](https://www.youtube.com/@HATSUNEMIKUCOLORFULSTAGE/videos)
+
+Direct links below are verified individual official uploads (not full playlists). The channel-specific searches are a fallback for finding the rest of the episodes or a matching playlist; they do not guarantee an upload exists. YouTube did not expose individual playlist IDs in the accessible channel listing. If a story is missing, use the official English game's story archive. Some JP events are not yet localized or were skipped on global. No fan-translated recordings are linked.
+
+### main stories — official English
+
+| Unit | Watch / find playlist |
+| --- | --- |
+| Wonderlands×Showtime | [Official channel search](https://www.youtube.com/@HATSUNEMIKUCOLORFULSTAGE/search?query=Wonderlands%20x%20Showtime%20Main%20Story) · [Episode 1](https://www.youtube.com/watch?v=6nY9qGyD_Ks) |
+| Nightcord at 25:00 | [Official channel search](https://www.youtube.com/@HATSUNEMIKUCOLORFULSTAGE/search?query=Nightcord%20at%2025%3A00%20Main%20Story) · [Opening](https://www.youtube.com/watch?v=Fu-J2kxxxek) |
+| Vivid BAD SQUAD | [Official channel search](https://www.youtube.com/@HATSUNEMIKUCOLORFULSTAGE/search?query=Vivid%20BAD%20SQUAD%20Main%20Story) · [Opening](https://www.youtube.com/watch?v=Tu8lbO3OwWw) |
+| MORE MORE JUMP! | [Official channel search](https://www.youtube.com/@HATSUNEMIKUCOLORFULSTAGE/search?query=MORE%20MORE%20JUMP!%20Main%20Story) · [Opening](https://www.youtube.com/watch?v=EjzogZcMM0A) |
+| Leo/need | [Official channel search](https://www.youtube.com/@HATSUNEMIKUCOLORFULSTAGE/search?query=Leo%2Fneed%20Main%20Story) · [Opening](https://www.youtube.com/watch?v=0U4tb_l84GE) |
+
+### round 1 — official English
+
+| Unit / focus | Event | Watch / find playlist |
 | --- | --- | --- |
-| Wonderlands×Showtime | [Main playlist](https://www.youtube.com/playlist?list=PLQdjQpE3RJWfu4s8o4rmOLRYiS87UrSlO) | [Key event playlist](https://www.youtube.com/playlist?list=PLmww2KTU7R0A0eouTSMJtHVCgMAlDsRjH) |
-| Nightcord at 25:00 | [Main playlist](https://www.youtube.com/playlist?list=PL6hkMKFF6IpsE78AMA4am8HVZuaUQ7k-f) | [Key event playlist](https://www.youtube.com/playlist?list=PLmww2KTU7R0CcgypohewmojeHwbs_dkc9) |
-| Vivid BAD SQUAD | [Main playlist](https://www.youtube.com/playlist?list=PLuetmkI-iYKlifuRI_0DN7gMFpTOjfyC-) | [Key event playlist](https://www.youtube.com/playlist?list=PLmww2KTU7R0Dov6XTXqmOIAvuZiTb97hO) |
-| MORE MORE JUMP! | [Main playlist](https://www.youtube.com/playlist?list=PL6hkMKFF6IpuPVqm3NC0udfd4HbuaBlJZ) | [Key event playlist](https://www.youtube.com/playlist?list=PLmww2KTU7R0AzocfMRyELFWcEWUYZ1MUA) |
-| Leo/need | [Main playlist](https://www.youtube.com/playlist?list=PL6hkMKFF6Ipu35gWc72Fg1pMaEunvUqRK) | [Key event playlist](https://www.youtube.com/playlist?list=PLmww2KTU7R0CXTIiMZMkneJPfKgCEY7C4) |
+| Rui1 | It's On! Wonder Halloween! | [Official channel search](https://www.youtube.com/@HATSUNEMIKUCOLORFULSTAGE/search?query=It's%20On!%20Wonder%20Halloween!%20Event%20Story) · [Episode 1](https://www.youtube.com/watch?v=rz_BT_2uCqI) |
+| Nene1 | On This Holy Night, I Sing | [Official channel search](https://www.youtube.com/@HATSUNEMIKUCOLORFULSTAGE/search?query=On%20This%20Holy%20Night%2C%20I%20Sing%20Event%20Story) · [Episode 1](https://www.youtube.com/watch?v=c7QwV15obt0) |
+| Emu1 | Smile of a Dreamer | [Official channel search](https://www.youtube.com/@HATSUNEMIKUCOLORFULSTAGE/search?query=Smile%20of%20a%20Dreamer%20Event%20Story) · [Episode 1](https://www.youtube.com/watch?v=THv4EwRD9D8) |
+| Tsukasa1 | Wonder Magical Showtime! | [Official channel search](https://www.youtube.com/@HATSUNEMIKUCOLORFULSTAGE/search?query=Wonder%20Magical%20Showtime!%20Event%20Story) |
+| Mafuyu1 | Imprisoned Marionette | [Official channel search](https://www.youtube.com/@HATSUNEMIKUCOLORFULSTAGE/search?query=Imprisoned%20Marionette%20Event%20Story) · [Episode 1](https://www.youtube.com/watch?v=lGnZ0K8gQe8) |
+| Ena1 | Insatiable Pale Color | [Official channel search](https://www.youtube.com/@HATSUNEMIKUCOLORFULSTAGE/search?query=Insatiable%20Pale%20Color%20Event%20Story) · [Episode 1](https://www.youtube.com/watch?v=qyL3HZdQJSg) |
+| Mizuki1 | Secret Distance | [Official channel search](https://www.youtube.com/@HATSUNEMIKUCOLORFULSTAGE/search?query=Secret%20Distance%20Event%20Story) · [Episode 1](https://www.youtube.com/watch?v=WsKGY1eQMSE) |
+| Nightcord at 25:00 | What's On Your Mind? Exciting Picnic! | [Official channel search](https://www.youtube.com/@HATSUNEMIKUCOLORFULSTAGE/search?query=What's%20On%20Your%20Mind%3F%20Exciting%20Picnic!%20Event%20Story) |
+| Kanade1 | Carnation Recollection | [Official channel search](https://www.youtube.com/@HATSUNEMIKUCOLORFULSTAGE/search?query=Carnation%20Recollection%20Event%20Story) · [Episode 1](https://www.youtube.com/watch?v=fkxTyzy-otE) |
+| An1 | Singing in Sync | [Official channel search](https://www.youtube.com/@HATSUNEMIKUCOLORFULSTAGE/search?query=Singing%20in%20Sync%20Event%20Story) · [Episode 1](https://www.youtube.com/watch?v=A1mnmDZCeKM) |
+| Toya1 | Nocturne Interlude | [Official channel search](https://www.youtube.com/@HATSUNEMIKUCOLORFULSTAGE/search?query=Nocturne%20Interlude%20Event%20Story) · [Episode 1](https://www.youtube.com/watch?v=ARr4S6ejpK8) |
+| Akito1 | STRAY BAD DOG | [Official channel search](https://www.youtube.com/@HATSUNEMIKUCOLORFULSTAGE/search?query=STRAY%20BAD%20DOG%20Event%20Story) |
+| Kohane1 | Awakening Beat | [Official channel search](https://www.youtube.com/@HATSUNEMIKUCOLORFULSTAGE/search?query=Awakening%20Beat%20Event%20Story) |
+| Airi1 | Time to RE-START! | [Official channel search](https://www.youtube.com/@HATSUNEMIKUCOLORFULSTAGE/search?query=Time%20to%20RE-START!%20Event%20Story) |
+| Shizuku1 | My Color! | [Official channel search](https://www.youtube.com/@HATSUNEMIKUCOLORFULSTAGE/search?query=My%20Color!%20Event%20Story) |
+| Minori1 | Hear Me! Hopeful Show♪ | [Official channel search](https://www.youtube.com/@HATSUNEMIKUCOLORFULSTAGE/search?query=Hear%20Me!%20Hopeful%20Show%E2%99%AA%20Event%20Story) |
+| Haruka1 | You Deserve It! Break Time! | [Official channel search](https://www.youtube.com/@HATSUNEMIKUCOLORFULSTAGE/search?query=You%20Deserve%20It!%20Break%20Time!%20Event%20Story) |
+| Saki1 | Stella After the Rain | [Official channel search](https://www.youtube.com/@HATSUNEMIKUCOLORFULSTAGE/search?query=Stella%20After%20the%20Rain%20Event%20Story) |
+| Honami1 | Don't Let Doubts Hold You Back | [Official channel search](https://www.youtube.com/@HATSUNEMIKUCOLORFULSTAGE/search?query=Don't%20Let%20Doubts%20Hold%20You%20Back%20Event%20Story) |
+| Leo/need | Musical Twilight Parade | [Official channel search](https://www.youtube.com/@HATSUNEMIKUCOLORFULSTAGE/search?query=Musical%20Twilight%20Parade%20Event%20Story) |
+| Leo/need | Singing Among the Cherry Blossoms | [Official channel search](https://www.youtube.com/@HATSUNEMIKUCOLORFULSTAGE/search?query=Singing%20Among%20the%20Cherry%20Blossoms%20Event%20Story) |
+| Shiho1 | Resonating with you | [Official channel search](https://www.youtube.com/@HATSUNEMIKUCOLORFULSTAGE/search?query=Resonating%20with%20you%20Event%20Story) |
+| Ichika1 | A Bright Future!! | [Official channel search](https://www.youtube.com/@HATSUNEMIKUCOLORFULSTAGE/search?query=A%20Bright%20Future!!%20Event%20Story) |
+| Cross-group | KAMIYAMA HIGH FESTIVAL! | [Official channel search](https://www.youtube.com/@HATSUNEMIKUCOLORFULSTAGE/search?query=KAMIYAMA%20HIGH%20FESTIVAL!%20Event%20Story) |
+| Cross-group | Doll Festival at the Tenma's | [Official channel search](https://www.youtube.com/@HATSUNEMIKUCOLORFULSTAGE/search?query=Doll%20Festival%20at%20the%20Tenma's%20Event%20Story) |
 
-All round 1 events are from 2020–2021. Use that year's playlist for mixed events, or the unit's key event playlist for its numbered focuses. Find each event by its title and date in the checklist; the collections may contain additional stories and may not be complete.
+For subsequent rounds, use the official channel's [event story search](https://www.youtube.com/@HATSUNEMIKUCOLORFULSTAGE/search?query=Event%20Story) and the titles from the reading order. Official English uploads are not guaranteed for every story. Follow episodes numerically, not the suggested-video order.
 
-**Event archives by original JP year:** [2020–2021](https://www.youtube.com/playlist?list=PLmww2KTU7R0Aq7vRlCiKKPLquR4FNzrZC) · [2022 (community-listed; availability unverified)](https://www.youtube.com/playlist?list=PLmww2KTU7R0BpNDQTOdnjHbwWURkewz-R) · [2023](https://www.youtube.com/playlist?list=PLmww2KTU7R0COU__1xDVu-KB7B5ohZ1TA) · [2024](https://www.youtube.com/playlist?list=PLmww2KTU7R0D7azfMrZh60MkX-rARFGms) · [2025 (partial)](https://www.youtube.com/playlist?list=PLmww2KTU7R0Ck1j8TNEDPOokgNToTLOgl).
-
-For newer or missing events, check the [official English channel](https://www.youtube.com/@HATSUNEMIKUCOLORFULSTAGE/playlists), the [Project Sekai Stories fan channel](https://www.youtube.com/@PRSKstories/playlists) (English captions where available), or the original Fandom links below. Some JP events have not been localized yet.
-
-Key event and year playlist source: [r/ProjectSekai's December 2026 resource thread](https://www.reddit.com/r/ProjectSekai/comments/1yde9wk/help_and_question_thread_december_5th_2026/), compiled by GladiolusLD and various translators. Playlist names were checked where accessible; individual video availability, captions, and chapter completeness have not been exhaustively verified. Last checked 2026-12-10.
+Last checked 2026-12-10. Direct links were matched to the verified official uploader and episode title; the channel's full playlist contents were not accessible for verification.
 
 <!-- youtube:end -->
 
