@@ -1,8 +1,6 @@
 name: Update reading checklist
 
 on:
-  schedule:
-    - cron: '27 1 * * *'
   workflow_dispatch:
 
 permissions:
@@ -15,7 +13,8 @@ concurrency:
 
 jobs:
   update:
-    if: github.ref_name == github.event.repository.default_branch
+    # Retained for rollback. The updater now runs in sekai-chronicles.
+    if: ${{ false }}
     runs-on: ubuntu-latest
     timeout-minutes: 8
     env:

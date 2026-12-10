@@ -1,3 +1,5 @@
+> **Moved to SEKAI Chronicles.** Use the [website tracker](https://mikumikudayoo.github.io/sekai-chronicles/tracker/) or the [new GitHub checklist](https://github.com/mikumikudayoo/sekai-chronicles/issues/1). This repository and its original checklist are retained for recovery. The scheduled updater now runs in SEKAI Chronicles.
+
 # Project SEKAI story tracker
 
 **[open the interactive reading checklist →](https://github.com/mikumikudayoo/pjsk-story-tracker/issues/1)**
