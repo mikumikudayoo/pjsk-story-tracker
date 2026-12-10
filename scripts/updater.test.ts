@@ -1,6 +1,6 @@
 import { describe, expect, test } from "bun:test";
 import {
-  missingTasks, ordered, readTasks, renderTasks, replaceCatalog, validate, type Catalog, type Comment, type Story,
+  missingTasks, ordered, readTasks, render, renderTasks, replaceCatalog, validate, type Catalog, type Comment, type Story,
 } from "./catalog";
 import { discover, type JpData } from "./discover";
 import { publishChecklist, type IssueApi } from "./issue";
@@ -57,6 +57,42 @@ function sources(fandomUnavailable = false, earlierMissing = false) {
 
 const now = Date.parse("2026-12-15T00:00Z");
 
+describe("official YouTube playlists", () => {
+  const main = baseline.stories.find(story => story.id === "main:n25")!;
+  const playlist = main.youtube!;
+  const story = { ...main, youtube: { ...playlist, localization: "unverified" as const } };
+
+  test("prints Fandom, the direct playlist, and the verification and episode order notes", () => {
+    const markdown = render([story], (_, text) => text);
+    expect(markdown).toContain(`[${story.title}](${story.url}) · [official YouTube playlist](${playlist.url})`);
+    expect(markdown).toContain("(localization unverified)");
+    expect(markdown).toContain("play episodes 17 and 18 in number order");
+    const verified = { ...story, youtube: { ...playlist, localization: "verified" as const } };
+    expect(render([verified], (_, text) => text)).not.toContain("localization unverified");
+    expect(render([{ ...story, youtube: undefined }], (_, text) => text)).toContain(
+      "no official YouTube playlist found",
+    );
+  });
+
+  test("rejects non-playlist URLs, injected markup, duplicate links, and invalid episode notes", () => {
+    const withPlaylist = (youtube: Story["youtube"]) => ({
+      ...baseline, stories: baseline.stories.map(item => item.id === main.id ? { ...item, youtube } : item),
+    });
+    for (const url of [
+      "https://www.youtube.com/@HATSUNEMIKUCOLORFULSTAGE/search?query=story",
+      "https://www.youtube.com/watch?v=episode",
+      playlist.url.replace("www.youtube.com", "example.org"),
+      playlist.url + "&index=1",
+      playlist.url + ")",
+      baseline.stories.find(item => item.id === "main:wxs")!.youtube!.url,
+    ]) {
+      expect(() => validate(withPlaylist({ ...playlist, url }))).toThrow("Invalid or duplicate YouTube playlist");
+    }
+    expect(() => validate(withPlaylist({ ...playlist, episodes: 0 }))).toThrow("Invalid or duplicate YouTube playlist");
+    expect(() => validate(withPlaylist({ ...playlist, outOfOrder: [17, 99] }))).toThrow("Invalid YouTube episode order note");
+  });
+});
+
 describe("story discovery", () => {
   test("uses JP dates, verified Fandom pages, existing focus numbers and group-first order", async () => {
     const next = await discover(baseline, now, sources());
@@ -75,6 +111,9 @@ describe("story discovery", () => {
     expect(roundSeven.slice(0, 4).map(story => story.date)).toEqual(["2026-02-19", "2026-06-20", "2026-09-14", "2026-12-12"]);
     expect(next.review.map(item => item.id)).toEqual(["jp:231"]);
     expect(await discover(next, now, sources())).toEqual(next);
+    expect(next.stories.find(story => story.id === "main:wxs")?.youtube).toEqual(
+      baseline.stories.find(story => story.id === "main:wxs")?.youtube,
+    );
   });
 
   test("holds a later focus when an earlier focus has no verified page", async () => {
@@ -155,6 +194,23 @@ describe("issue publishing", () => {
     await expect(publishChecklist(updated, api)).rejects.toThrow("Lost response");
     expect(await publishChecklist(updated, api)).toEqual({ added: 0, indexUpdated: true });
     expect(state.comments).toHaveLength(2);
+  });
+
+  test("publishes a playlist backfill in the live index without editing existing tasks", async () => {
+    const { state, api } = setup();
+    const mainsWithoutPlaylists = {
+      ...catalog, stories: catalog.stories.map(story => ({ ...story, youtube: undefined })),
+    };
+    await publishChecklist(mainsWithoutPlaylists, api, migration);
+    state.body = state.body.replace(/<!-- youtube:start -->[\s\S]*?<!-- youtube:end -->/,
+      "<!-- youtube:start -->\nold search guide\n<!-- youtube:end -->");
+    const before = structuredClone(state.comments);
+    expect(await publishChecklist(catalog, api)).toEqual({ added: 0, indexUpdated: true });
+    expect(state.comments).toEqual(before);
+    expect(state.body).not.toContain("old search guide");
+    expect(state.body).toContain("](https://www.youtube.com/playlist?list=");
+    expect(state.body).toContain("#issuecomment-100");
+    expect(await publishChecklist(catalog, api)).toEqual({ added: 0, indexUpdated: false });
   });
 
   test("refuses missing, removed or duplicated progress instead of recreating it", async () => {

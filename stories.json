@@ -8,35 +8,64 @@
       "group": "ln",
       "kind": "main",
       "title": "Leo/need",
-      "url": "https://projectsekai.fandom.com/wiki/Leo/need/Story"
+      "url": "https://projectsekai.fandom.com/wiki/Leo/need/Story",
+      "youtube": {
+        "url": "https://www.youtube.com/playlist?list=PLk-RPbe5veVbbt8u8YRwRvP6CZ_s5yX0x",
+        "episodes": 20,
+        "localization": "unverified"
+      }
     },
     {
       "id": "main:mmj",
       "group": "mmj",
       "kind": "main",
       "title": "MORE MORE JUMP!",
-      "url": "https://projectsekai.fandom.com/wiki/MORE_MORE_JUMP!/Story"
+      "url": "https://projectsekai.fandom.com/wiki/MORE_MORE_JUMP!/Story",
+      "youtube": {
+        "url": "https://www.youtube.com/playlist?list=PLk-RPbe5veVazAcE7xjVSkfgKBzdsn_Dw",
+        "episodes": 20,
+        "localization": "unverified"
+      }
     },
     {
       "id": "main:vbs",
       "group": "vbs",
       "kind": "main",
       "title": "Vivid BAD SQUAD",
-      "url": "https://projectsekai.fandom.com/wiki/Vivid_BAD_SQUAD/Story"
+      "url": "https://projectsekai.fandom.com/wiki/Vivid_BAD_SQUAD/Story",
+      "youtube": {
+        "url": "https://www.youtube.com/playlist?list=PLk-RPbe5veVa3prJO8X-_DwKvOOGGi9nz",
+        "episodes": 20,
+        "localization": "unverified"
+      }
     },
     {
       "id": "main:wxs",
       "group": "wxs",
       "kind": "main",
       "title": "Wonderlands×Showtime",
-      "url": "https://projectsekai.fandom.com/wiki/Wonderlands_x_Showtime/Story"
+      "url": "https://projectsekai.fandom.com/wiki/Wonderlands_x_Showtime/Story",
+      "youtube": {
+        "url": "https://www.youtube.com/playlist?list=PLk-RPbe5veVaWnjzzaLrgFrNeMlx36d84",
+        "episodes": 20,
+        "localization": "unverified"
+      }
     },
     {
       "id": "main:n25",
       "group": "n25",
       "kind": "main",
       "title": "Nightcord at 25:00",
-      "url": "https://projectsekai.fandom.com/wiki/25-ji,_Nightcord_de./Story"
+      "url": "https://projectsekai.fandom.com/wiki/25-ji,_Nightcord_de./Story",
+      "youtube": {
+        "url": "https://www.youtube.com/playlist?list=PLk-RPbe5veVZKVbZmhQraiVOn0xmYxvq5",
+        "episodes": 20,
+        "localization": "unverified",
+        "outOfOrder": [
+          17,
+          18
+        ]
+      }
     },
     {
       "id": "jp:1",
@@ -46,7 +75,12 @@
       "url": "https://projectsekai.fandom.com/wiki/Stella_After_the_Rain/Story",
       "date": "2020-10-09",
       "round": 1,
-      "focus": "Saki"
+      "focus": "Saki",
+      "youtube": {
+        "url": "https://www.youtube.com/playlist?list=PLk-RPbe5veVbkFMqh2YP-V7mnmXxl4JIf",
+        "episodes": 8,
+        "localization": "unverified"
+      }
     },
     {
       "id": "jp:2",
@@ -56,7 +90,12 @@
       "url": "https://projectsekai.fandom.com/wiki/Imprisoned_Marionette/Story",
       "date": "2020-10-20",
       "round": 1,
-      "focus": "Mafuyu"
+      "focus": "Mafuyu",
+      "youtube": {
+        "url": "https://www.youtube.com/playlist?list=PLk-RPbe5veVYZuY9FD_xrSRBMci_jdFCb",
+        "episodes": 8,
+        "localization": "unverified"
+      }
     },
     {
       "id": "jp:3",
@@ -66,7 +105,16 @@
       "url": "https://projectsekai.fandom.com/wiki/It%27s_On!_Wonder_Halloween!/Story",
       "date": "2020-10-31",
       "round": 1,
-      "focus": "Rui"
+      "focus": "Rui",
+      "youtube": {
+        "url": "https://www.youtube.com/playlist?list=PLk-RPbe5veVZgiICS_oheqvF-6mtaTmCj",
+        "episodes": 8,
+        "localization": "unverified",
+        "outOfOrder": [
+          5,
+          6
+        ]
+      }
     },
     {
       "id": "jp:5",
@@ -76,7 +124,12 @@
       "url": "https://projectsekai.fandom.com/wiki/Time_to_RE-START!/Story",
       "date": "2020-11-19",
       "round": 1,
-      "focus": "Airi"
+      "focus": "Airi",
+      "youtube": {
+        "url": "https://www.youtube.com/playlist?list=PLk-RPbe5veVZXmlUjYH9mOLxI__jWlhRB",
+        "episodes": 8,
+        "localization": "unverified"
+      }
     },
     {
       "id": "jp:6",
@@ -86,7 +139,12 @@
       "url": "https://projectsekai.fandom.com/wiki/Singing_in_Sync/Story",
       "date": "2020-11-30",
       "round": 1,
-      "focus": "An"
+      "focus": "An",
+      "youtube": {
+        "url": "https://www.youtube.com/playlist?list=PLk-RPbe5veVatOD5zoBiLgyf290aIXG4x",
+        "episodes": 8,
+        "localization": "unverified"
+      }
     },
     {
       "id": "jp:7",
@@ -95,7 +153,12 @@
       "title": "KAMIYAMA HIGH FESTIVAL!",
       "url": "https://projectsekai.fandom.com/wiki/KAMIYAMA_HIGH_FESTIVAL!/Story",
       "date": "2020-12-10",
-      "round": 1
+      "round": 1,
+      "youtube": {
+        "url": "https://www.youtube.com/playlist?list=PLk-RPbe5veVbu_kEgSNJNQYqkbvmgpbzM",
+        "episodes": 8,
+        "localization": "unverified"
+      }
     },
     {
       "id": "jp:8",
@@ -105,7 +168,12 @@
       "url": "https://projectsekai.fandom.com/wiki/On_This_Holy_Night,_I_Sing/Story",
       "date": "2020-12-20",
       "round": 1,
-      "focus": "Nene"
+      "focus": "Nene",
+      "youtube": {
+        "url": "https://www.youtube.com/playlist?list=PLk-RPbe5veVZqFhtkEhzlqkwD5o0esIqC",
+        "episodes": 8,
+        "localization": "unverified"
+      }
     },
     {
       "id": "jp:10",
@@ -115,7 +183,12 @@
       "url": "https://projectsekai.fandom.com/wiki/Don%27t_Let_Doubts_Hold_You_Back/Story",
       "date": "2021-01-10",
       "round": 1,
-      "focus": "Honami"
+      "focus": "Honami",
+      "youtube": {
+        "url": "https://www.youtube.com/playlist?list=PLk-RPbe5veVbVtp7JsKgdkdzD7kLmCjKs",
+        "episodes": 8,
+        "localization": "unverified"
+      }
     },
     {
       "id": "jp:11",
@@ -125,7 +198,12 @@
       "url": "https://projectsekai.fandom.com/wiki/My_Color!/Story",
       "date": "2021-01-21",
       "round": 1,
-      "focus": "Shizuku"
+      "focus": "Shizuku",
+      "youtube": {
+        "url": "https://www.youtube.com/playlist?list=PLk-RPbe5veVb0tapHkvzi30_uf150to4T",
+        "episodes": 8,
+        "localization": "unverified"
+      }
     },
     {
       "id": "jp:12",
@@ -135,7 +213,12 @@
       "url": "https://projectsekai.fandom.com/wiki/Nocturne_Interlude/Story",
       "date": "2021-01-31",
       "round": 1,
-      "focus": "Toya"
+      "focus": "Toya",
+      "youtube": {
+        "url": "https://www.youtube.com/playlist?list=PLk-RPbe5veVZJ8QD6h1pZHnnHRzC3IW6w",
+        "episodes": 8,
+        "localization": "unverified"
+      }
     },
     {
       "id": "jp:13",
@@ -144,7 +227,12 @@
       "title": "Musical Twilight Parade",
       "url": "https://projectsekai.fandom.com/wiki/Musical_Twilight_Parade/Story",
       "date": "2021-02-09",
-      "round": 1
+      "round": 1,
+      "youtube": {
+        "url": "https://www.youtube.com/playlist?list=PLk-RPbe5veVYGgMqfYPAiECsRVCGcO30D",
+        "episodes": 8,
+        "localization": "unverified"
+      }
     },
     {
       "id": "jp:14",
@@ -154,7 +242,12 @@
       "url": "https://projectsekai.fandom.com/wiki/Insatiable_Pale_Color/Story",
       "date": "2021-02-18",
       "round": 1,
-      "focus": "Ena"
+      "focus": "Ena",
+      "youtube": {
+        "url": "https://www.youtube.com/playlist?list=PLk-RPbe5veVaUwpxijdwP9Y-og8kVvF-V",
+        "episodes": 8,
+        "localization": "unverified"
+      }
     },
     {
       "id": "jp:15",
@@ -164,7 +257,12 @@
       "url": "https://projectsekai.fandom.com/wiki/Smile_of_a_Dreamer/Story",
       "date": "2021-02-28",
       "round": 1,
-      "focus": "Emu"
+      "focus": "Emu",
+      "youtube": {
+        "url": "https://www.youtube.com/playlist?list=PLk-RPbe5veVbI-L0zJNSoqkVg8ipK0ORv",
+        "episodes": 8,
+        "localization": "unverified"
+      }
     },
     {
       "id": "jp:16",
@@ -173,7 +271,12 @@
       "title": "Doll Festival at the Tenma's",
       "url": "https://projectsekai.fandom.com/wiki/Doll_Festival_at_the_Tenma%27s/Story",
       "date": "2021-03-10",
-      "round": 1
+      "round": 1,
+      "youtube": {
+        "url": "https://www.youtube.com/playlist?list=PLk-RPbe5veVakRlahNnc_RnT5285P5br_",
+        "episodes": 8,
+        "localization": "unverified"
+      }
     },
     {
       "id": "jp:17",
@@ -183,7 +286,12 @@
       "url": "https://projectsekai.fandom.com/wiki/Hear_Me!_Hopeful_Show%E2%99%AA/Story",
       "date": "2021-03-22",
       "round": 1,
-      "focus": "Minori"
+      "focus": "Minori",
+      "youtube": {
+        "url": "https://www.youtube.com/playlist?list=PLk-RPbe5veVYQhENO-VCWXzZLZVEJ6_MJ",
+        "episodes": 8,
+        "localization": "unverified"
+      }
     },
     {
       "id": "jp:18",
@@ -192,7 +300,12 @@
       "title": "Singing Among the Cherry Blossoms",
       "url": "https://projectsekai.fandom.com/wiki/Singing_Among_the_Cherry_Blossoms/Story",
       "date": "2021-04-01",
-      "round": 1
+      "round": 1,
+      "youtube": {
+        "url": "https://www.youtube.com/playlist?list=PLk-RPbe5veVZLKkYMiI6Gz7Lkhs9KxzDY",
+        "episodes": 8,
+        "localization": "unverified"
+      }
     },
     {
       "id": "jp:19",
@@ -202,7 +315,12 @@
       "url": "https://projectsekai.fandom.com/wiki/Secret_Distance/Story",
       "date": "2021-04-11",
       "round": 1,
-      "focus": "Mizuki"
+      "focus": "Mizuki",
+      "youtube": {
+        "url": "https://www.youtube.com/playlist?list=PLk-RPbe5veVYpUUuQlfH45uwqSUnsu9iq",
+        "episodes": 8,
+        "localization": "unverified"
+      }
     },
     {
       "id": "jp:20",
@@ -212,7 +330,12 @@
       "url": "https://projectsekai.fandom.com/wiki/Resonating_with_you/Story",
       "date": "2021-04-21",
       "round": 1,
-      "focus": "Shiho"
+      "focus": "Shiho",
+      "youtube": {
+        "url": "https://www.youtube.com/playlist?list=PLk-RPbe5veVZP_pNLgF6LW0p3hmAoKbAp",
+        "episodes": 8,
+        "localization": "unverified"
+      }
     },
     {
       "id": "jp:21",
@@ -222,7 +345,12 @@
       "url": "https://projectsekai.fandom.com/wiki/STRAY_BAD_DOG/Story",
       "date": "2021-04-30",
       "round": 1,
-      "focus": "Akito"
+      "focus": "Akito",
+      "youtube": {
+        "url": "https://www.youtube.com/playlist?list=PLk-RPbe5veVbEWIi2BjhItaSvA7WXbS_j",
+        "episodes": 8,
+        "localization": "unverified"
+      }
     },
     {
       "id": "jp:22",
@@ -231,7 +359,16 @@
       "title": "What's On Your Mind? Exciting Picnic!",
       "url": "https://projectsekai.fandom.com/wiki/What%27s_On_Your_Mind%3F_Exciting_Picnic!/Story",
       "date": "2021-05-10",
-      "round": 1
+      "round": 1,
+      "youtube": {
+        "url": "https://www.youtube.com/playlist?list=PLk-RPbe5veVZU5_S_rnp7iDyZ18uuotOS",
+        "episodes": 8,
+        "localization": "unverified",
+        "outOfOrder": [
+          4,
+          5
+        ]
+      }
     },
     {
       "id": "jp:23",
@@ -241,7 +378,12 @@
       "url": "https://projectsekai.fandom.com/wiki/You_Deserve_It!_Break_Time!/Story",
       "date": "2021-05-21",
       "round": 1,
-      "focus": "Haruka"
+      "focus": "Haruka",
+      "youtube": {
+        "url": "https://www.youtube.com/playlist?list=PLk-RPbe5veVYjM4RnZo5b92_ab0Y0-YK1",
+        "episodes": 8,
+        "localization": "unverified"
+      }
     },
     {
       "id": "jp:25",
@@ -251,7 +393,12 @@
       "url": "https://projectsekai.fandom.com/wiki/Wonder_Magical_Showtime!/Story",
       "date": "2021-06-11",
       "round": 1,
-      "focus": "Tsukasa"
+      "focus": "Tsukasa",
+      "youtube": {
+        "url": "https://www.youtube.com/playlist?list=PLk-RPbe5veVa5CL5lQx2FEz3OPL_wVblG",
+        "episodes": 8,
+        "localization": "unverified"
+      }
     },
     {
       "id": "jp:26",
@@ -261,7 +408,12 @@
       "url": "https://projectsekai.fandom.com/wiki/Carnation_Recollection/Story",
       "date": "2021-06-21",
       "round": 1,
-      "focus": "Kanade"
+      "focus": "Kanade",
+      "youtube": {
+        "url": "https://www.youtube.com/playlist?list=PLk-RPbe5veVbA4-hoX71_wFyzFgAnztJo",
+        "episodes": 8,
+        "localization": "unverified"
+      }
     },
     {
       "id": "jp:28",
@@ -271,7 +423,12 @@
       "url": "https://projectsekai.fandom.com/wiki/Awakening_Beat/Story",
       "date": "2021-07-09",
       "round": 1,
-      "focus": "Kohane"
+      "focus": "Kohane",
+      "youtube": {
+        "url": "https://www.youtube.com/playlist?list=PLk-RPbe5veVYA2w1QLj93LNGmrbwlfjCr",
+        "episodes": 8,
+        "localization": "unverified"
+      }
     },
     {
       "id": "jp:34",
@@ -291,7 +448,12 @@
       "url": "https://projectsekai.fandom.com/wiki/Unnamed_Harmony/Story",
       "date": "2021-06-30",
       "round": 2,
-      "focus": "Saki"
+      "focus": "Saki",
+      "youtube": {
+        "url": "https://www.youtube.com/playlist?list=PLk-RPbe5veVbwVC0qSlEpHcaJ0vAOHSFM",
+        "episodes": 8,
+        "localization": "unverified"
+      }
     },
     {
       "id": "jp:29",
@@ -300,7 +462,12 @@
       "title": "The Sounds of a Summer Festival!",
       "url": "https://projectsekai.fandom.com/wiki/The_Sounds_of_a_Summer_Festival!/Story",
       "date": "2021-07-20",
-      "round": 2
+      "round": 2,
+      "youtube": {
+        "url": "https://www.youtube.com/playlist?list=PLk-RPbe5veVayok1xT8evyQ3B8AJzp8uu",
+        "episodes": 8,
+        "localization": "unverified"
+      }
     },
     {
       "id": "jp:31",

@@ -9,6 +9,13 @@ export const groups = {
 export type Group = keyof typeof groups;
 const groupOrder = Object.keys(groups) as Group[];
 
+type YouTubePlaylist = {
+  url: string;
+  episodes: number;
+  localization: "verified" | "unverified";
+  outOfOrder?: [number, number];
+};
+
 export type Story = {
   id: string;
   group: Group;
@@ -20,6 +27,7 @@ export type Story = {
   focus?: string;
   series?: number;
   note?: string;
+  youtube?: YouTubePlaylist;
 };
 
 export type Review = { id: string; date: string; reason: string };
@@ -65,6 +73,7 @@ export function validate(catalog: Catalog): void {
     throw new Error("Invalid catalog structure");
   }
   const ids = new Set<string>();
+  const playlists = new Set<string>();
   const focusNumbers = new Set<string>();
   const mains = new Set<Group>();
   for (const story of catalog.stories) {
@@ -74,6 +83,21 @@ export function validate(catalog: Catalog): void {
     }
     ids.add(story.id);
     fandomUrl(story.url);
+    if (story.youtube !== undefined) {
+      const playlist = story.youtube;
+      if (!playlist || typeof playlist.url !== "string" ||
+          !/^https:\/\/www\.youtube\.com\/playlist\?list=PL[\w-]{32}$/.test(playlist.url) ||
+          playlists.has(playlist.url) || !positive(playlist.episodes) ||
+          !["verified", "unverified"].includes(playlist.localization)) {
+        throw new Error(`Invalid or duplicate YouTube playlist: ${story.id}`);
+      }
+      const pair = playlist.outOfOrder;
+      if (pair !== undefined && (!Array.isArray(pair) || pair.length !== 2 ||
+          !pair.every(positive) || pair[0] >= pair[1] || pair[1] > playlist.episodes)) {
+        throw new Error(`Invalid YouTube episode order note: ${story.id}`);
+      }
+      playlists.add(playlist.url);
+    }
     if (story.kind === "main") {
       if (story.id !== `main:${story.group}` || story.round !== undefined || story.date !== undefined) {
         throw new Error(`Invalid main story: ${story.id}`);
@@ -123,7 +147,13 @@ function escape(text: string): string {
 }
 
 function storyLine(story: Story): string {
-  const label = `[${escape(story.title)}](${fandomUrl(story.url)})`;
+  const playlist = story.youtube;
+  const youtube = playlist
+    ? `[official YouTube playlist](${playlist.url})` +
+      (playlist.localization === "unverified" ? " (localization unverified)" : "") +
+      (playlist.outOfOrder ? ` · play episodes ${playlist.outOfOrder.join(" and ")} in number order` : "")
+    : "no official YouTube playlist found";
+  const label = `[${escape(story.title)}](${fandomUrl(story.url)}) · ${youtube}`;
   if (story.kind === "main") return label;
   const type = {
     focus: `**${story.focus ? escape(story.focus) : ""}${story.round}**`,
@@ -156,15 +186,29 @@ export function render(stories: Story[], line: (story: Story, text: string) => s
 
 export const catalogStart = "<!-- catalog:start -->";
 export const catalogEnd = "<!-- catalog:end -->";
+const youtubeStart = "<!-- youtube:start -->";
+const youtubeEnd = "<!-- youtube:end -->";
+const youtubeGuide = `## official YouTube playlists
+
+Each story title opens Fandom. Playlist links go to the verified [HATSUNE MIKU: COLORFUL STAGE! English channel](https://www.youtube.com/@HATSUNEMIKUCOLORFULSTAGE/playlists). The playlist owner, episode uploaders, story titles and numbered episode counts were checked. “Localization unverified” means the on-screen game text still needs a playback check. Where no official playlist was found, use the in-game English story archive if the event is available there.`;
 
 export function replaceCatalog(markdown: string, body: string): string {
-  const before = markdown.indexOf(catalogStart);
-  const after = markdown.indexOf(catalogEnd);
+  const hasGuide = markdown.includes(youtubeStart) || markdown.includes(youtubeEnd);
+  const guide = `${youtubeStart}\n\n${youtubeGuide}\n\n${youtubeEnd}`;
+  const index = hasGuide
+    ? replaceSection(markdown, youtubeStart, youtubeEnd, youtubeGuide)
+    : markdown.replace(catalogStart, `${guide}\n\n${catalogStart}`);
+  return replaceSection(index, catalogStart, catalogEnd, body);
+}
+
+function replaceSection(markdown: string, start: string, end: string, body: string): string {
+  const before = markdown.indexOf(start);
+  const after = markdown.indexOf(end);
   if (before === -1 || after <= before ||
-      markdown.lastIndexOf(catalogStart) !== before || markdown.lastIndexOf(catalogEnd) !== after) {
-    throw new Error("Expected one pair of catalog markers");
+      markdown.lastIndexOf(start) !== before || markdown.lastIndexOf(end) !== after) {
+    throw new Error(`Expected one pair of markers for ${start}`);
   }
-  return markdown.slice(0, before + catalogStart.length) + "\n\n" + body.trim() + "\n\n" + markdown.slice(after);
+  return markdown.slice(0, before + start.length) + "\n\n" + body.trim() + "\n\n" + markdown.slice(after);
 }
 
 export type Task = { checked: boolean; comment: number };

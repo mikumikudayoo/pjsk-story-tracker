@@ -14,10 +14,13 @@ edit `stories.json`. keep each story's `id` when correcting other fields. `main:
 | `round` | positive integer for an event. for a focus it is the character's established focus number |
 | `focus` | established character display name for a numbered focus, such as `Mizuki`. the renderer adds the number |
 | `series`, `note` | optional verified World Link series number and a short, spoiler-free note |
+| `youtube` | optional official English-channel playlist metadata. record the direct playlist URL, numbered episode count excluding a main story's opening, localization status, and any reversed episode pair |
 
 the five mains go first. events sort by round, then group, then JP start date, then numeric event id. key mixed events go in the group with the verified in-game Key Story badge and beside the neighboring numbered focuses. unit World Links use their unit's block and do not consume a character focus number. for newly found unit World Links, the default slot is the last released focus round for that unit. cross-group World Links and curated extras go after the five groups in the round they accompany. dates across rounds give the original JP release order. for instance, Saki2 originally came before Ichika1.
 
 the updater treats existing rows as curated and leaves their fields intact. fix a Fandom link or classification in the catalog by editing the existing row. optionally correct its displayed label or link in the matching issue comment as well. keep every `<!-- story:… -->` marker and checkbox state intact in that comment. a user can still click a checkbox without editing Markdown. keep the comments and the generated index on issue #1 so the updater can detect a missing task instead of recreating it unchecked.
+
+for YouTube, start at the [official English channel's playlist tab](https://www.youtube.com/@HATSUNEMIKUCOLORFULSTAGE/playlists). confirm that the playlist and every episode belong to that channel, match the story, and cover the numbered episodes in the game archive. set `localization` to `verified` after checking that the game's dialogue and UI are in English in the recording itself. while playback evidence is unavailable, set it to `unverified` so the generated index discloses that. leave `youtube` unset when no matching official playlist was found. discovery leaves curated playlist metadata intact and newly discovered stories display the missing-playlist label until reviewed.
 
 ## reviewing discoveries
 
