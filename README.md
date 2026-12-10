@@ -8,6 +8,29 @@ numbered focuses, key mixed events, and unit World Links are part of the key rea
 
 [maintenance and audit guide](MAINTENANCE.md)
 
+<!-- youtube:start -->
+## watch on YouTube (English)
+
+Prefer the [official COLORFUL STAGE! English channel's playlists](https://www.youtube.com/@HATSUNEMIKUCOLORFULSTAGE/playlists) when available. The links below are community English-subtitled playlists, not official localizations. Japanese voice audio is expected; turn on English captions when needed. Use the reading order below rather than autoplaying into later events.
+
+| Unit | Main story | Key event stories |
+| --- | --- | --- |
+| Wonderlands×Showtime | [Main playlist](https://www.youtube.com/playlist?list=PLQdjQpE3RJWfu4s8o4rmOLRYiS87UrSlO) | [Key event playlist](https://www.youtube.com/playlist?list=PLmww2KTU7R0A0eouTSMJtHVCgMAlDsRjH) |
+| Nightcord at 25:00 | [Main playlist](https://www.youtube.com/playlist?list=PL6hkMKFF6IpsE78AMA4am8HVZuaUQ7k-f) | [Key event playlist](https://www.youtube.com/playlist?list=PLmww2KTU7R0CcgypohewmojeHwbs_dkc9) |
+| Vivid BAD SQUAD | [Main playlist](https://www.youtube.com/playlist?list=PLuetmkI-iYKlifuRI_0DN7gMFpTOjfyC-) | [Key event playlist](https://www.youtube.com/playlist?list=PLmww2KTU7R0Dov6XTXqmOIAvuZiTb97hO) |
+| MORE MORE JUMP! | [Main playlist](https://www.youtube.com/playlist?list=PL6hkMKFF6IpuPVqm3NC0udfd4HbuaBlJZ) | [Key event playlist](https://www.youtube.com/playlist?list=PLmww2KTU7R0AzocfMRyELFWcEWUYZ1MUA) |
+| Leo/need | [Main playlist](https://www.youtube.com/playlist?list=PL6hkMKFF6Ipu35gWc72Fg1pMaEunvUqRK) | [Key event playlist](https://www.youtube.com/playlist?list=PLmww2KTU7R0CXTIiMZMkneJPfKgCEY7C4) |
+
+All round 1 events are from 2020–2021. Use that year's playlist for mixed events, or the unit's key event playlist for its numbered focuses. Find each event by its title and date in the checklist; the collections may contain additional stories and may not be complete.
+
+**Event archives by original JP year:** [2020–2021](https://www.youtube.com/playlist?list=PLmww2KTU7R0Aq7vRlCiKKPLquR4FNzrZC) · [2022 (community-listed; availability unverified)](https://www.youtube.com/playlist?list=PLmww2KTU7R0BpNDQTOdnjHbwWURkewz-R) · [2023](https://www.youtube.com/playlist?list=PLmww2KTU7R0COU__1xDVu-KB7B5ohZ1TA) · [2024](https://www.youtube.com/playlist?list=PLmww2KTU7R0D7azfMrZh60MkX-rARFGms) · [2025 (partial)](https://www.youtube.com/playlist?list=PLmww2KTU7R0Ck1j8TNEDPOokgNToTLOgl).
+
+For newer or missing events, check the [official English channel](https://www.youtube.com/@HATSUNEMIKUCOLORFULSTAGE/playlists), the [Project Sekai Stories fan channel](https://www.youtube.com/@PRSKstories/playlists) (English captions where available), or the original Fandom links below. Some JP events have not been localized yet.
+
+Key event and year playlist source: [r/ProjectSekai's December 2026 resource thread](https://www.reddit.com/r/ProjectSekai/comments/1yde9wk/help_and_question_thread_december_5th_2026/), compiled by GladiolusLD and various translators. Playlist names were checked where accessible; individual video availability, captions, and chapter completeness have not been exhaustively verified. Last checked 2026-12-10.
+
+<!-- youtube:end -->
+
 <!-- catalog:start -->
 
 ## main stories
